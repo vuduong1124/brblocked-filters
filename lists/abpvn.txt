@@ -1,7 +1,7 @@
 ! Title: ABPVN
 ! Source: https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn.txt
 ! License: GPLv3, https://github.com/abpvn/abpvn
-! Converted: 2026-11-27 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Converted: 2026-11-29 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
 ! Domains: 69
 ! Cosmetic: 809
 ||ad.vidverto.io^
@@ -59,7 +59,7 @@
 ||pub.akadigital.vn^
 ||pub.lavamedia.vn^
 ||pub.lavanetwork.net^
-||q3ei4f.rophim10.fit^
+||q3ei4f.rophim10.art^
 ||qc.coccoc.com^
 ||qc.violet.vn^
 ||realclick.vn^
@@ -373,6 +373,8 @@ javtiful.com###latest-censored-videos>.row>div.pb-3.col:nth-of-type(1)
 javtopxx2.com###fbox-background
 javtopxx2.com##.logo-player
 javtopxx2.com##.sticky_bottom
+jhutechstore.com###popup-ad-box
+jhutechstore.com##.banner-ad
 jophim.top##.float-ck-center-lt
 kenh14.vn##.ads-sponsor
 kenh14.vn##.khw-adk14-wrapper
@@ -547,20 +549,20 @@ rakhoizbk.cc##.footer-banner
 rakhoizbk.cc##.sk_balloon
 reatimes.vn##div[class^="adv-"]
 rophim1.space##.sspp-area
-rophim10.fit##.adserver
-rophim10.fit##.mt-3.topics-line.topics-grid.topics-list
+rophim10.art##.adserver
+rophim10.art##.mt-3.topics-line.topics-grid.topics-list
 rophimz.ad##.sspp-area
 rophimz.top##.float-ck-center-lt
-rphang.fund###aboveFirstPost
-rphang.fund##.bbMediaWrapper-inner>.samCodeUnit
-rphang.fund##.js-replyNewMessageContainer.block-body>div.samCodeUnit>.samItem
-rphang.fund##.p-body-pageContent>.samCodeUnit
-rphang.fund##.p-footer
-rphang.fund##.samVideoOverlay
-rphang.fund##.topmobileads
-rphang.fund##body>.samCodeUnit
-rphang.fund##div.samCodeUnit[data-position="footer_fixed"]
-rphang.fund##div.samItem:has(video.topmobileads)
+rphang.land###aboveFirstPost
+rphang.land##.bbMediaWrapper-inner>.samCodeUnit
+rphang.land##.js-replyNewMessageContainer.block-body>div.samCodeUnit>.samItem
+rphang.land##.p-body-pageContent>.samCodeUnit
+rphang.land##.p-footer
+rphang.land##.samVideoOverlay
+rphang.land##.topmobileads
+rphang.land##body>.samCodeUnit
+rphang.land##div.samCodeUnit[data-position="footer_fixed"]
+rphang.land##div.samItem:has(video.topmobileads)
 sachmoi.net##.boxzilla-bottom-right-container
 sachmoi.net##[href^="https://gotrackecom.info"]
 saostar.vn###mobi-top
@@ -638,8 +640,6 @@ thefaplive.com###popup_fi
 thefaplive.com###wap_bottombanner
 thefaplive.com##.hidden-md.right.col-3
 thefaplive.com##body>.container>div
-theperfecttooltribute.com###popup-ad-box
-theperfecttooltribute.com##.banner-ad
 thethao1.mannhan24.pro###hots-btn
 thethao1.mannhan24.pro##.bn-popup-bottom-sdwdwxw
 thethao1.mannhan24.pro##[href="/top-nha-cai.html"]
