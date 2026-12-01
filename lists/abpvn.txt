@@ -1,9 +1,9 @@
 ! Title: ABPVN
 ! Source: https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn.txt
 ! License: GPLv3, https://github.com/abpvn/abpvn
-! Converted: 2026-11-29 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Converted: 2026-12-01 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
 ! Domains: 69
-! Cosmetic: 809
+! Cosmetic: 819
 ||ad.vidverto.io^
 ||adcenter.cx^
 ||adflex.vn^
@@ -198,13 +198,13 @@ clipphot.co##.mini-player
 coinphoton.com##.header-fix-ads
 coinphoton.com##.lepopup-popup-container
 coinphoton.com##.lepopup-popup-overlay
-coiphim.art##.ad-floater
-coiphim.art##.ads
-coiphim.art##.banner
-coiphim.art##.popunder-link
-coiphim.art##.promotion-popup
-coiphim.art##.video-ad-layer
-coiphim.art##li.special.parent
+coiphim.homes##.ad-floater
+coiphim.homes##.ads
+coiphim.homes##.banner
+coiphim.homes##.popunder-link
+coiphim.homes##.promotion-popup
+coiphim.homes##.video-ad-layer
+coiphim.homes##li.special.parent
 colatv45.live###catfish-ad
 colatv45.live##.blv-follow-btn
 colatv45.live##.btn-primary.btn
@@ -222,8 +222,8 @@ congthucvatly.com##.fixed
 congthucvatly.com##.mb-4>[style="min-height: 350px;"]
 contuhoc.com##a[rel="noopener noreferrer"]
 cryptoviet.com##.widget-wrap.widget_text
-damconuong.help##.catfish-ad
-damconuong.help##a[rel="nofollow"]
+damconuong.cafe##.catfish-ad
+damconuong.cafe##a[rel="nofollow"]
 dantri.com.vn###bannerMasthead
 dantri.com.vn###desktop-home-top-page
 dantri.com.vn###mobile-home-middle-1
@@ -287,15 +287,15 @@ gamer18.net##.fixed-banner-bottom
 gamer18.net##div[id^="divFLR"]
 gamevui.vn##.adbox
 genk.vn##.khw-ads-wrapper.clearfix
-ghienphimz.ink##.ad-floater
-ghienphimz.ink##.ads
-ghienphimz.ink##.banner
-ghienphimz.ink##.no-ads
-ghienphimz.ink##.parent.special
-ghienphimz.ink##.partner-me
-ghienphimz.ink##.popunder-link
-ghienphimz.ink##.promotion-popup
-ghienphimz.ink##.video-ad-layer
+ghienphimz.lat##.ad-floater
+ghienphimz.lat##.ads
+ghienphimz.lat##.banner
+ghienphimz.lat##.no-ads
+ghienphimz.lat##.parent.special
+ghienphimz.lat##.partner-me
+ghienphimz.lat##.popunder-link
+ghienphimz.lat##.promotion-popup
+ghienphimz.lat##.video-ad-layer
 giadinhonline.vn##.adv
 giadinhonline.vn##.exp_qc_share
 giavang.org##.sponsor-img
@@ -318,6 +318,9 @@ gocmod.com##center:has(.adsbygoogle)
 gocmod.com##div[style^="position: fixed"]
 googleapiscdn.com###avs-banner-overlay
 googleapiscdn.com###avs-pause-ad
+haysexhihi.biz##.catfish-bottom
+haysexhihi.biz##.catfish-top
+haysexhihi.biz##.xx-ads
 haysexvn.shop###vl-header-adx
 haysexvn.shop##.castfish-wrappe
 haysexvn.shop##.popup
@@ -387,6 +390,9 @@ ketqua16.net##.col-sm-10.kqcenter
 ketqua16.net##.kqbackground.vien ~ a[target="_blank"]
 ketqua16.net##a[rel="nofollow"]
 khoahoc.tv##.adbox
+khophim.org##.approved-campaign-strip
+khophim.org##.campaign-banner-v2
+khophim.org##.campaign-welcome
 khotruyen.ac##.gwd-banner-image
 kickass.sx##.dssdffds
 kickass.sx##.novertpad.clearleft.downloadButtonGroup.buttonsline
@@ -456,8 +462,8 @@ motchillw.ac##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.
 motchillxe.cc##.overlay-1
 motphimchilll.art###catfish_ad_top
 motphimz.to##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.fixed
-nettruyen16s.com##.ad_info
-nettruyen16s.com##.ads_insert_shop
+nettruyen17s.com##.ad_info
+nettruyen17s.com##.ads_insert_shop
 nettruyenar.com##.banner
 new.tructiepnba.me##.truct-catfish
 new.tructiepnba.me##.truct-widget
@@ -513,7 +519,6 @@ phimmoihd.shop##.\32 xl\:left-2.sm\:left-1.left-0.-translate-y-1\/2.z-40.top-1\/
 phimmoihd.shop##.\32 xl\:right-2.sm\:right-1.right-0.-translate-y-1\/2.z-40.top-1\/2.fixed
 phimmoihd.shop##.p-4.bg-black\/70.overflow-y-auto.justify-center.items-center.flex.z-\[70\].inset-0.fixed
 phimmoihd.shop##.pt-3.pb-1.px-2.z-\[60\].bottom-0.inset-x-0.fixed
-phimsex9x.com##.xx-ads
 phimsexhayvne.com##.float-ck-center-lt
 phimsexsuong3x.net##.catfish-bottom
 phimtuoitho.tv##.pc-catfixx
@@ -541,17 +546,17 @@ quatvn.stream###popupBanner
 quatvn.stream###popupOverlay
 quatvn.stream###stickyFooterAds
 quatvn.stream###topBannerAds
-rakhoizbk.cc###wap_bottombanner
-rakhoizbk.cc##.bookmaker-selector-container
-rakhoizbk.cc##.btn-8xbet
-rakhoizbk.cc##.btn-odds
-rakhoizbk.cc##.footer-banner
-rakhoizbk.cc##.sk_balloon
+rakhoizaj.cc###wap_bottombanner
+rakhoizaj.cc##.bookmaker-selector-container
+rakhoizaj.cc##.btn-8xbet
+rakhoizaj.cc##.btn-odds
+rakhoizaj.cc##.footer-banner
+rakhoizaj.cc##.sk_balloon
 reatimes.vn##div[class^="adv-"]
 rophim1.space##.sspp-area
 rophim10.art##.adserver
 rophim10.art##.mt-3.topics-line.topics-grid.topics-list
-rophimz.ad##.sspp-area
+rophimz.to##.sspp-area
 rophimz.top##.float-ck-center-lt
 rphang.land###aboveFirstPost
 rphang.land##.bbMediaWrapper-inner>.samCodeUnit
@@ -569,9 +574,6 @@ saostar.vn###mobi-top
 saostar.vn##.ads
 saostar.vn##.pc-bill
 sayhentai.cx##.float-ck-center-lt
-sexhihi18.me##.catfish-bottom
-sexhihi18.me##.catfish-top
-sexhihi18.me##.xx-ads
 sexmupxinh.net##.catfish-top
 sexmupxinh.net##.catfix
 sexmupxinh.net##.xx-ads
@@ -866,12 +868,20 @@ xiuren.org###bannerIn
 xiuren.org###exoIMFrame
 xiuren.org###nativeAds_1505931906161
 xiuren.org##div[id^="exo_slider_"]
-xnhau.plus##.fp-ui>div[style]
-xnhau.plus##.sponsor
-xnhau.plus##.spot
+xnhau.ski##.fp-ui>div[style]
+xnhau.ski##.sponsor
+xnhau.ski##.spot
 xnxx.com###content-ad-top-zone
 xoilac.livecdnem.com##.odds-button
 xoilac.livecdnem.com##.odds-button2
+xoilac365xh.cc###wap_bottombanner
+xoilac365xh.cc##.as-hide-popup-chat
+xoilac365xh.cc##.bookmaker-selector-container
+xoilac365xh.cc##.btn-8xbet
+xoilac365xh.cc##.btn-odds
+xoilac365xh.cc##.footer-banner
+xoilac365xh.cc##.sk_balloon
+xphimheo.com##.xx-ads
 xphimsexvl.com##.quangcaomobile
 yanhh3d.now###catfish-ads
 ybox.vn###ybox-H1>div[style]
