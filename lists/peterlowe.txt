@@ -1,8 +1,8 @@
 ! Title: Peter Lowe
 ! Source: https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext
 ! License: https://pgl.yoyo.org/adservers/policy.php
-! Converted: 2026-11-30 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
-! Domains: 3555
+! Converted: 2026-12-02 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Domains: 3562
 ! Cosmetic: 0
 ||101com.com^
 ||180hits.de^
@@ -824,7 +824,9 @@
 ||afraidlanguage.com^
 ||agencysignals.com^
 ||agkn.com^
+||agt.p.360.cn^
 ||ah-ha.com^
+||ahacdn.me^
 ||ahalogy.com^
 ||aheadday.com^
 ||aim4media.com^
@@ -1782,6 +1784,7 @@
 ||gothamads.com^
 ||gotraffic.net^
 ||gp.dejanews.com^
+||grammarbaby.com^
 ||grandfatherguitar.com^
 ||granlite.com^
 ||grapeshot.co.uk^
@@ -2450,6 +2453,7 @@
 ||orionember.com^
 ||ota.cartrawler.com^
 ||otheve.beacon.qq.com^
+||otidapi.com^
 ||otto-images.developershed.com^
 ||ourdreamstaticpages.pages.dev^
 ||outbrain.com^
@@ -2473,6 +2477,7 @@
 ||pageranktop.com^
 ||painstakingpickle.com^
 ||paleleaf.com^
+||pangle.io^
 ||panickypancake.com^
 ||panoramicplane.com^
 ||parachutehome.sjv.io^
@@ -2864,6 +2869,7 @@
 ||servedbyopenx.com^
 ||servethis.com^
 ||services.hearstmags.com^
+||session-replay.browser-intake-datadoghq.com^
 ||session.bugsnag.kindle.amazon.dev^
 ||sessioncam.com^
 ||sexcounter.com^
@@ -3359,6 +3365,7 @@
 ||understoodocean.com^
 ||undertone.com^
 ||unidentifiedanalytics.web.app^
+||unifybots.com^
 ||unloadyourself.com^
 ||unruly.co^
 ||unrulymedia.com^
