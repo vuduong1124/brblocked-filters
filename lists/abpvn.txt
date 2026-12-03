@@ -1,9 +1,9 @@
 ! Title: ABPVN
 ! Source: https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn.txt
 ! License: GPLv3, https://github.com/abpvn/abpvn
-! Converted: 2026-12-02 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Converted: 2026-12-03 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
 ! Domains: 69
-! Cosmetic: 819
+! Cosmetic: 818
 ||ad.vidverto.io^
 ||adcenter.cx^
 ||adflex.vn^
@@ -121,6 +121,7 @@ animevietsub.zone##.mobile-catfish-top
 animevietsub.zone##.mobile-catfixx
 animevietsub.zone##.pc-catfixx
 antt.vn##.ads
+aphimsex.com##.xx-ads
 api.anime3s.com##.t_logo
 audiotruyenfull.com##.code-block-24.code-block
 autodaily.vn###banner3double
@@ -190,8 +191,8 @@ chuoichientvplus.com##.ad-catfish
 chuoichientvplus.com##.ad-topbanners
 chuoichientvplus.com##.cct-partner-row
 chuoichientvplus.com##.cct-sponsor-strip
-cliphot69.study###custom_html-42
-cliphot69.study##.float-ck-center-lt
+cliphot69.garden###custom_html-42
+cliphot69.garden##.float-ck-center-lt
 cliphotvn69.com##.float-ck-center-lt
 clipphot.co##.cashfish
 clipphot.co##.mini-player
@@ -331,8 +332,8 @@ hh3dhay.ceo###overlay
 hh3dhay.ceo###top_addd
 hhdragon.blog###catfish
 hhdragon.blog##.catfish-img
-hhninja1.lol###catfish
-hhtm.club###catfish-ads
+hhninja2.lol###catfish
+hhtm.shop###catfish-ads
 hhtq.press###catfish
 hhtq.press###sponsor-balloon
 hhtq.press###top-banner-pc
@@ -371,7 +372,7 @@ idpvn.com##[id^="idpvn-"]
 ipatool.codevn.net##.ad-left
 ipatool.codevn.net##.ad-right
 javgiga.wordpress.com##.pum-overlay
-javhdz.sh##.catfish-bottom
+javhdz.now##.catfish-bottom
 javtiful.com###latest-censored-videos>.row>div.pb-3.col:nth-of-type(1)
 javtopxx2.com###fbox-background
 javtopxx2.com##.logo-player
@@ -444,8 +445,6 @@ metruyencv.com##[href$="/goout/lazada"]
 metruyencv.com##section.nh-section:nth-of-type(5)
 metruyencv.net##[href$="/goout/lazada"]
 metruyencv.net##section.nh-section:nth-of-type(5)
-mezcalrancholaquinta.com###popup-ad-box
-mezcalrancholaquinta.com##.banner-ad
 minhngoc.net.vn##[id^="adv"]
 misseschloe.co.za###vl-header-adx
 misseschloe.co.za##.catfish-bottom
@@ -460,7 +459,7 @@ motchilltvphim.com###popup_banner_beta
 motchilltvphim.com##.sda-catfish
 motchillw.ac##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.fixed
 motchillxe.cc##.overlay-1
-motphimchilll.art###catfish_ad_top
+motphimchilll.buzz###catfish_ad_top
 motphimz.to##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.fixed
 nettruyen17s.com##.ad_info
 nettruyen17s.com##.ads_insert_shop
@@ -541,11 +540,11 @@ qmhv3.shop##.p-4.justify-center.items-center.flex.backdrop-blur-sm.bg-black\/80.
 quantrimang.com###adrighttop
 quantrimang.com###adsposttop
 quantrimang.com##.adbox
-quatvn.stream###afterContentAds
-quatvn.stream###popupBanner
-quatvn.stream###popupOverlay
-quatvn.stream###stickyFooterAds
-quatvn.stream###topBannerAds
+quatvn.here###afterContentAds
+quatvn.here###popupBanner
+quatvn.here###popupOverlay
+quatvn.here###stickyFooterAds
+quatvn.here###topBannerAds
 rakhoizbf.cc###wap_bottombanner
 rakhoizbf.cc##.bookmaker-selector-container
 rakhoizbf.cc##.btn-8xbet
@@ -581,7 +580,12 @@ sexphimhayw.pro##.quangcaomobile
 sextop.asia###video_player ~ div[id]
 sextop.asia##div[style^="position:fixed;inset:0px;z-index:100000;"]
 sexviet69.cc##.float-ck-center-lt
+sexvietnamonline.com###vl-header-wrapper
+sexvietnamonline.com##.xx-ads
+sexvietnamonline.com##body>div
 soha.vn##[id^="admzone"]
+sojazzorchestra.com###popup-ad-box
+sojazzorchestra.com##.banner-ad
 sport5.vn##.afw-topbanner
 ss.90phut27.com###m-bet
 ss.90phut27.com##.btn-bet-top
@@ -682,10 +686,6 @@ tinmoi.vn##.ads-position
 tinnhanhchungkhoan.vn##.fyi
 tinxe.vn##.box-bound-midd-middetail.box-bound-midd
 toquoc.vn##.banner
-trangsexdam.net###f186fb23a33995d91ce3c2212189178c8
-trangsexdam.net##.hd-tube-desktop
-trangsexdam.net##.hd-tube-mobile
-trangsexdam.net##.w1e48c4420b7073bc11916c6c1de226bb
 truyenaudiocv.org##.col-xs-12>.ads-large
 truyenaudiocv.org##.js-editors-choice-slider.editors-choice-slider>.adsbygoogle
 truyenfull.live###header-ads-full
@@ -757,8 +757,8 @@ videophapluat.baophapluat.vn##[href*="vietcombank.com.vn"]
 vieclam.tv###bnc0
 vieclam.tv###bnc1
 viet69.be##.footer-fixed-br-container
-viet69hayz.pics###castfish
-viet69hayz.pics##.popup
+viet69hayz.biz###castfish
+viet69hayz.biz##.popup
 viet69vn.at##.footer-fixed-br-container
 vietcetera.com##.styles_topBanner__NL_gW
 vietfones.vn##.vfs_banner
@@ -868,20 +868,19 @@ xiuren.org###bannerIn
 xiuren.org###exoIMFrame
 xiuren.org###nativeAds_1505931906161
 xiuren.org##div[id^="exo_slider_"]
-xnhau.ski##.fp-ui>div[style]
-xnhau.ski##.sponsor
-xnhau.ski##.spot
+xnhau.sale##.fp-ui>div[style]
+xnhau.sale##.sponsor
+xnhau.sale##.spot
 xnxx.com###content-ad-top-zone
 xoilac.livecdnem.com##.odds-button
 xoilac.livecdnem.com##.odds-button2
-xoilac365xh.cc###wap_bottombanner
-xoilac365xh.cc##.as-hide-popup-chat
-xoilac365xh.cc##.bookmaker-selector-container
-xoilac365xh.cc##.btn-8xbet
-xoilac365xh.cc##.btn-odds
-xoilac365xh.cc##.footer-banner
-xoilac365xh.cc##.sk_balloon
-xphimheo.com##.xx-ads
+xoilac365xk.cc###wap_bottombanner
+xoilac365xk.cc##.as-hide-popup-chat
+xoilac365xk.cc##.bookmaker-selector-container
+xoilac365xk.cc##.btn-8xbet
+xoilac365xk.cc##.btn-odds
+xoilac365xk.cc##.footer-banner
+xoilac365xk.cc##.sk_balloon
 xphimsexvl.com##.quangcaomobile
 yanhh3d.you###catfish-ads
 ybox.vn###ybox-H1>div[style]
