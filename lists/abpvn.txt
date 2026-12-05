@@ -1,9 +1,9 @@
 ! Title: ABPVN
 ! Source: https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn.txt
 ! License: GPLv3, https://github.com/abpvn/abpvn
-! Converted: 2026-12-03 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Converted: 2026-12-05 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
 ! Domains: 69
-! Cosmetic: 818
+! Cosmetic: 819
 ||ad.vidverto.io^
 ||adcenter.cx^
 ||adflex.vn^
@@ -59,7 +59,7 @@
 ||pub.akadigital.vn^
 ||pub.lavamedia.vn^
 ||pub.lavanetwork.net^
-||q3ei4f.rophim10.art^
+||q3ei4f.rophim10.asia^
 ||qc.coccoc.com^
 ||qc.violet.vn^
 ||realclick.vn^
@@ -121,7 +121,6 @@ animevietsub.zone##.mobile-catfish-top
 animevietsub.zone##.mobile-catfixx
 animevietsub.zone##.pc-catfixx
 antt.vn##.ads
-aphimsex.com##.xx-ads
 api.anime3s.com##.t_logo
 audiotruyenfull.com##.code-block-24.code-block
 autodaily.vn###banner3double
@@ -182,6 +181,8 @@ chatboxn.com##a[target="_blank"][rel="nofollow"]
 checkscam.vn##.qh_qcbp
 chodansinh.net##.link-gold
 chodansinh.net##[id^="banner"]
+choletnjvoyance.com###popup-ad-box
+choletnjvoyance.com##.banner-ad
 chophim.fit##.p-4.bg-black\/65.justify-center.items-center.flex.z-\[90\].inset-0.fixed
 chophim.fit##.pointer-events-none.justify-center.flex.z-\[80\].bottom-0.inset-x-0.fixed
 chophimviet.top###scriptDiv:has(.adsbygoogle)
@@ -199,13 +200,13 @@ clipphot.co##.mini-player
 coinphoton.com##.header-fix-ads
 coinphoton.com##.lepopup-popup-container
 coinphoton.com##.lepopup-popup-overlay
-coiphim.living##.ad-floater
-coiphim.living##.ads
-coiphim.living##.banner
-coiphim.living##.popunder-link
-coiphim.living##.promotion-popup
-coiphim.living##.video-ad-layer
-coiphim.living##li.special.parent
+coiphim.beer##.ad-floater
+coiphim.beer##.ads
+coiphim.beer##.banner
+coiphim.beer##.popunder-link
+coiphim.beer##.promotion-popup
+coiphim.beer##.video-ad-layer
+coiphim.beer##li.special.parent
 colatv45.live###catfish-ad
 colatv45.live##.blv-follow-btn
 colatv45.live##.btn-primary.btn
@@ -301,13 +302,13 @@ giadinhonline.vn##.adv
 giadinhonline.vn##.exp_qc_share
 giavang.org##.sponsor-img
 giavang.org##.tradingview-widget-copyright
-giovang.baby##.balloon-wrapper
-giovang.baby##.banner_popup
-giovang.baby##.banners-bottom
-giovang.baby##.bc-hidden-link.seo4s-resolve-link
-giovang.baby##.box-odds-match
-giovang.baby##.is-active.football.preview-detail-item>.col-info>.tiny-info>.cta>.btn-2.btn
-giovang.baby##.nav-top-nha-cai
+giovang.hair##.balloon-wrapper
+giovang.hair##.banner_popup
+giovang.hair##.banners-bottom
+giovang.hair##.bc-hidden-link.seo4s-resolve-link
+giovang.hair##.box-odds-match
+giovang.hair##.is-active.football.preview-detail-item>.col-info>.tiny-info>.cta>.btn-2.btn
+giovang.hair##.nav-top-nha-cai
 gockhuat.net###ad_global_below_navbar
 gocmod.com###bannerContainer1
 gocmod.com###bannerContainer2
@@ -319,9 +320,6 @@ gocmod.com##center:has(.adsbygoogle)
 gocmod.com##div[style^="position: fixed"]
 googleapiscdn.com###avs-banner-overlay
 googleapiscdn.com###avs-pause-ad
-haysexhihi.biz##.catfish-bottom
-haysexhihi.biz##.catfish-top
-haysexhihi.biz##.xx-ads
 haysexvn.shop###vl-header-adx
 haysexvn.shop##.castfish-wrappe
 haysexvn.shop##.popup
@@ -518,6 +516,7 @@ phimoinhat.sbs###mb-catfish
 phimoinhat.sbs###pc-catfish
 phimoinhat.sbs##.ad-container
 phimoinhat.sbs##.popUpBannerBox
+phimsexdep.pro##.xx-ads
 phimsexhayvne.com##.float-ck-center-lt
 phimsexsuong3x.net##.catfish-bottom
 phimtuoitho.tv##.pc-catfixx
@@ -534,9 +533,9 @@ plcdn.xyz##.odds-button2
 qdnd.vn##.box-banner
 qmanga.art##.gwd-banner-image
 qmh.garden###catfish-ad-banner
-qmhv3.shop##.global-sticky-ads
-qmhv3.shop##.header>app-banner
-qmhv3.shop##.p-4.justify-center.items-center.flex.backdrop-blur-sm.bg-black\/80.z-\[9999\].inset-0.fixed
+qmhv3.lat##.global-sticky-ads
+qmhv3.lat##.header>app-banner
+qmhv3.lat##.p-4.justify-center.items-center.flex.backdrop-blur-sm.bg-black\/80.z-\[9999\].inset-0.fixed
 quantrimang.com###adrighttop
 quantrimang.com###adsposttop
 quantrimang.com##.adbox
@@ -545,16 +544,16 @@ quatvn.here###popupBanner
 quatvn.here###popupOverlay
 quatvn.here###stickyFooterAds
 quatvn.here###topBannerAds
-rakhoizbf.cc###wap_bottombanner
-rakhoizbf.cc##.bookmaker-selector-container
-rakhoizbf.cc##.btn-8xbet
-rakhoizbf.cc##.btn-odds
-rakhoizbf.cc##.footer-banner
-rakhoizbf.cc##.sk_balloon
+rakhoizzf.cc###wap_bottombanner
+rakhoizzf.cc##.bookmaker-selector-container
+rakhoizzf.cc##.btn-8xbet
+rakhoizzf.cc##.btn-odds
+rakhoizzf.cc##.footer-banner
+rakhoizzf.cc##.sk_balloon
 reatimes.vn##div[class^="adv-"]
 rophim1.space##.sspp-area
-rophim10.art##.adserver
-rophim10.art##.mt-3.topics-line.topics-grid.topics-list
+rophim10.asia##.adserver
+rophim10.asia##.mt-3.topics-line.topics-grid.topics-list
 rophimz.to##.sspp-area
 rophimz.top##.float-ck-center-lt
 rphang.land###aboveFirstPost
@@ -573,6 +572,9 @@ saostar.vn###mobi-top
 saostar.vn##.ads
 saostar.vn##.pc-bill
 sayhentai.cx##.float-ck-center-lt
+sexhihi3x.com##.catfish-bottom
+sexhihi3x.com##.catfish-top
+sexhihi3x.com##.xx-ads
 sexmupxinh.net##.catfish-top
 sexmupxinh.net##.catfix
 sexmupxinh.net##.xx-ads
@@ -581,11 +583,10 @@ sextop.asia###video_player ~ div[id]
 sextop.asia##div[style^="position:fixed;inset:0px;z-index:100000;"]
 sexviet69.cc##.float-ck-center-lt
 sexvietnamonline.com###vl-header-wrapper
+sexvietnamonline.com##.vl-underplayer-wrapper
 sexvietnamonline.com##.xx-ads
 sexvietnamonline.com##body>div
 soha.vn##[id^="admzone"]
-sojazzorchestra.com###popup-ad-box
-sojazzorchestra.com##.banner-ad
 sport5.vn##.afw-topbanner
 ss.90phut27.com###m-bet
 ss.90phut27.com##.btn-bet-top
@@ -874,13 +875,13 @@ xnhau.sale##.spot
 xnxx.com###content-ad-top-zone
 xoilac.livecdnem.com##.odds-button
 xoilac.livecdnem.com##.odds-button2
-xoilac365xk.cc###wap_bottombanner
-xoilac365xk.cc##.as-hide-popup-chat
-xoilac365xk.cc##.bookmaker-selector-container
-xoilac365xk.cc##.btn-8xbet
-xoilac365xk.cc##.btn-odds
-xoilac365xk.cc##.footer-banner
-xoilac365xk.cc##.sk_balloon
+xoilac365xl.cc###wap_bottombanner
+xoilac365xl.cc##.as-hide-popup-chat
+xoilac365xl.cc##.bookmaker-selector-container
+xoilac365xl.cc##.btn-8xbet
+xoilac365xl.cc##.btn-odds
+xoilac365xl.cc##.footer-banner
+xoilac365xl.cc##.sk_balloon
 xphimsexvl.com##.quangcaomobile
 yanhh3d.you###catfish-ads
 ybox.vn###ybox-H1>div[style]

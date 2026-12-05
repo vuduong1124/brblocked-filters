@@ -1,9 +1,10 @@
 ! Title: Peter Lowe
 ! Source: https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext
 ! License: https://pgl.yoyo.org/adservers/policy.php
-! Converted: 2026-12-03 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
-! Domains: 3564
+! Converted: 2026-12-05 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Domains: 3560
 ! Cosmetic: 0
+||1-1ads.com^
 ||101com.com^
 ||180hits.de^
 ||180searchassistant.com^
@@ -325,7 +326,6 @@
 ||adreporting.com^
 ||adrevolver.com^
 ||adriver.ru^
-||adrolays.de^
 ||adrotate.de^
 ||adrotic.girlonthenet.com^
 ||adrta.com^
@@ -1185,7 +1185,6 @@
 ||causecherry.com^
 ||cautiouscredit.com^
 ||cbanners.virtuagirlhd.com^
-||cbzxy.com^
 ||cdn.bannerflow.com^
 ||cdn.branch.io^
 ||cdn.freshmarketer.com^
@@ -1277,6 +1276,7 @@
 ||clickbrokers.com^
 ||clickcease.com^
 ||clickdensity.com^
+||clickedyclick.com^
 ||clickfuse.com^
 ||clickhereforcellphones.com^
 ||clickngo.top^
@@ -1398,7 +1398,6 @@
 ||cpx.to^
 ||cpxinteractive.com^
 ||cqcounter.com^
-||crabbychin.com^
 ||craktraffic.com^
 ||crashchance.com^
 ||crashlytics.com^
@@ -3124,7 +3123,6 @@
 ||tagtoo.com^
 ||tailsweep.com^
 ||tailsweep.se^
-||takethatad.com^
 ||tamgrt.com^
 ||tangibleteam.com^
 ||tangyamount.com^
@@ -3196,7 +3194,6 @@
 ||tinytendency.com^
 ||tiresomethunder.com^
 ||tkbo.com^
-||tls.telemetry.swe.quicinc.com^
 ||tlvmedia.com^
 ||tm.br.de^
 ||tnkexchange.com^
@@ -3505,7 +3502,6 @@
 ||www.photo-ads.co.uk^
 ||www8.glam.com^
 ||wwwpromoter.com^
-||x-traceur.com^
 ||x6.yakiuchi.com^
 ||xad.com^
 ||xapads.com^
