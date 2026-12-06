@@ -1,8 +1,8 @@
 ! Title: Peter Lowe
 ! Source: https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext
 ! License: https://pgl.yoyo.org/adservers/policy.php
-! Converted: 2026-12-05 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
-! Domains: 3560
+! Converted: 2026-12-06 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Domains: 3563
 ! Cosmetic: 0
 ||1-1ads.com^
 ||101com.com^
@@ -681,6 +681,8 @@
 ||adserver.virginmedia.com^
 ||adserver.waggonerguide.com^
 ||adserver01.de^
+||adserver1-images.backbeatmedia.com^
+||adserver1.backbeatmedia.com^
 ||adserverplus.com^
 ||adserverpub.com^
 ||adserversolutions.com^
@@ -971,7 +973,6 @@
 ||b.videoamp.com^
 ||b3.videoamp.com^
 ||ba.afl.rakuten.co.jp^
-||backbeatmedia.com^
 ||backtension.com^
 ||bagave.com^
 ||bagsurprise.com^
@@ -1137,6 +1138,7 @@
 ||bubblyaction.com^
 ||buddycanvas.com^
 ||bugpuk.ru^
+||bullseye.backbeatmedia.com^
 ||buysellads.com^
 ||buzzonclick.com^
 ||bwp.download.com^
@@ -2808,6 +2810,7 @@
 ||s.adroll.com^
 ||s.appreports.net^
 ||s.dmmew.com^
+||s.onlinharshmadia.com^
 ||s.uuidksinc.net^
 ||s20dh7e9dh.com^
 ||s2d6.com^
