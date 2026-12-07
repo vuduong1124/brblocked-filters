@@ -1,8 +1,8 @@
 ! Title: hostsVN
 ! Source: https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts
 ! License: MIT, https://github.com/bigdargon/hostsVN
-! Converted: 2026-11-12 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
-! Domains: 9348
+! Converted: 2026-12-07 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Domains: 9368
 ! Cosmetic: 0
 ||0a0d-d3l1vr.b-cdn.net^
 ||0i0i0i0.com^
@@ -190,6 +190,7 @@
 ||acint.net^
 ||ackcdn.net^
 ||acobt.tech^
+||acquirecardedsullen.com^
 ||acquiredeceasedundress.com^
 ||acridtwist.com^
 ||acs-mum.alibabachengdun.com^
@@ -1421,6 +1422,7 @@
 ||adzerk.net^
 ||aeffe3nhrua5hua.com^
 ||aegis.qq.com^
+||aelionvel.com^
 ||aelwynvel.com^
 ||aem-collector-22ylcwym.kgslb.com^
 ||aem-collector.daumkakao.io^
@@ -1638,6 +1640,7 @@
 ||als.baidu.com^
 ||alt-ad.mail.ru^
 ||alternativecpmgate.com^
+||alwfuwanl.in^
 ||alwingulla.com^
 ||alwxamfivx.com^
 ||am.diecasepachas.cyou^
@@ -2105,6 +2108,7 @@
 ||astat.nikkei.com^
 ||astonishlandmassnervy.com^
 ||astraon255.net^
+||astronautlividlyreformer.com^
 ||aswpsdkeu.com^
 ||aswpsdkus.com^
 ||async-px-eu.dynamicyield.com^
@@ -2166,6 +2170,7 @@
 ||awembd.com^
 ||awempire.com^
 ||aweprt.com^
+||awesomeoval.me^
 ||awhilediplomagloss.com^
 ||awin1.com^
 ||awjojjrimaf.in^
@@ -2405,6 +2410,7 @@
 ||bi.vhost.vn^
 ||bi.yeshen.com^
 ||bicolourprepossessstrong.com^
+||bicotbohfma.in^
 ||bid.atmtd.com^
 ||bid.glass^
 ||bid.novvy.ai^
@@ -2491,6 +2497,7 @@
 ||blutrumpet.com^
 ||bm.annonce.cz^
 ||bmmads.com^
+||bmnejivbdr.com^
 ||bmycupptafr.com^
 ||bncloudfl.com^
 ||bngpt.com^
@@ -2780,7 +2787,6 @@
 ||cdn.myad.vn^
 ||cdn.netcatx.com^
 ||cdn.onesignal.com^
-||cdn.pbxai.com^
 ||cdn.pncloudfl.com^
 ||cdn.popupsmart.com^
 ||cdn.qc24h.com^
@@ -4133,6 +4139,7 @@
 ||fwmrm.net^
 ||fxclix.com^
 ||fxstyle.net^
+||fxtfdnbwlp.com^
 ||fxx5.com^
 ||fyber.com^
 ||fzip.thanhnien.vn^
@@ -4346,6 +4353,7 @@
 ||greatdexchange.com^
 ||greedseed.world^
 ||greenplasticdua.com^
+||greentrafsa.com^
 ||greystripe.com^
 ||gridaisefty.com^
 ||groovinads.com^
@@ -5001,6 +5009,7 @@
 ||kiynew.com^
 ||kjdvn1340-ads.blogspot.com^
 ||kkdeldurlxjjcz.com^
+||kl.expwycheapie.com^
 ||klangoo.com^
 ||klclick1.com^
 ||klick.vn^
@@ -5081,6 +5090,7 @@
 ||layer-ads.de^
 ||lbn.ru^
 ||lby2kd27c.com^
+||lc.corinnesegue.rest^
 ||lcs.loginfra.com^
 ||ldjsypolwypxy.space^
 ||lduohrmhrme.com^
@@ -5897,6 +5907,7 @@
 ||mssdk32-normal.capcutapi.com^
 ||mstat.tpns.sh.tencent.com^
 ||mstat.tpns.tencent.com^
+||mstoqchbixqa.com^
 ||mstorer.net^
 ||mt.binmanoboles.com^
 ||mt34iofvjay.com^
@@ -6431,6 +6442,7 @@
 ||pbstck.com^
 ||pbterra.com^
 ||pbx-ams1.corp.appnexus.com^
+||pbxai.com^
 ||pc-mon-boot.capcutapi.com^
 ||pc-mon-normal-sg.capcutapi.com^
 ||pc-mon-v2-boot.capcutapi.com^
@@ -6607,6 +6619,7 @@
 ||plummypokefunbenefit.com^
 ||plusungratefulinstruction.com^
 ||pm.w55c.net^
+||pmakzeshoa.in^
 ||pmddby.com^
 ||pmfstream.appnexus.com^
 ||pnhoppacwh.com^
@@ -7051,6 +7064,7 @@
 ||record.mrwin.com^
 ||recordedthereby.com^
 ||recoverystabilizevarmint.com^
+||red-article.pro^
 ||red-graybedevilother.com^
 ||redebitapedom.com^
 ||redfastlabs.com^
@@ -7110,6 +7124,7 @@
 ||reports.ubimo.com^
 ||reproio.com^
 ||republika.onet.pl^
+||reqstat.api.mega.co.nz^
 ||res-ad-kr.kajicam.com^
 ||res-ad.kajicam.com^
 ||res.ayads.co^
@@ -7408,6 +7423,7 @@
 ||searchmagnified.com^
 ||searchmarketing.com^
 ||searchramp.com^
+||secpiqrprt.com^
 ||secretspiders.com^
 ||secure-console.appnexus.com^
 ||secure.ayads.co^
@@ -8159,6 +8175,7 @@
 ||therapistla.com^
 ||therichkids.com^
 ||theweblocker.net^
+||thickteaching.com^
 ||thinknear.com^
 ||thirdrespect.com^
 ||thongke.24h.com.vn^
@@ -8531,6 +8548,7 @@
 ||ttrk.io^
 ||ttus.tructiepbongda.me^
 ||tu.bawrelcuttail.com^
+||tu.dinomysstorm.com^
 ||tubeadvertising.eu^
 ||tubecorp.com^
 ||tubecup.net^
@@ -8643,6 +8661,7 @@
 ||union.ucweb.com^
 ||unityads.unity3d.com^
 ||unkempt-hand.com^
+||unlinedsound.com^
 ||unmalleableredistributeone.com^
 ||unoadsrv.com^
 ||unrulymedia.com^
@@ -8650,6 +8669,7 @@
 ||unsungpolicy.com^
 ||untd.com^
 ||untidyquestion.com^
+||untiedsleepoffattorney.com^
 ||untimburra.com^
 ||unugilpcyxoep.com^
 ||unusuallypilgrim.com^
