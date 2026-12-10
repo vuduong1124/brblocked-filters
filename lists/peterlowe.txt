@@ -1,8 +1,8 @@
 ! Title: Peter Lowe
 ! Source: https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext
 ! License: https://pgl.yoyo.org/adservers/policy.php
-! Converted: 2026-12-07 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
-! Domains: 3564
+! Converted: 2026-12-10 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Domains: 3565
 ! Cosmetic: 0
 ||1-1ads.com^
 ||101com.com^
@@ -2066,6 +2066,7 @@
 ||liftdna.com^
 ||ligatus.com^
 ||ligatus.de^
+||lighteatery.com^
 ||lightspeedcash.com^
 ||lightstep.medium.systems^
 ||lijit.com^

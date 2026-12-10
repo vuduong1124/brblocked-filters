@@ -1,7 +1,7 @@
 ! Title: ABPVN
 ! Source: https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn.txt
 ! License: GPLv3, https://github.com/abpvn/abpvn
-! Converted: 2026-12-09 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Converted: 2026-12-10 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
 ! Domains: 69
 ! Cosmetic: 824
 ||ad.vidverto.io^
@@ -239,7 +239,7 @@ diadiem.com##.div_box_adv
 docnhanh.vn##.ad-position-container
 docnhanh.vn##.ads-position
 docnhanh.vn##.lg\:\!h-\[260px\].\!h-\[240px\].lg\:mb-3.lg\:mt-1.tss-widget
-doctruyen3qhub.club##.advertisement
+doctruyen3qhub.co##.advertisement
 doctruyenqq.net###flyer
 doctruyenqq.net##.md-overlay
 doctruyenqq.net##.md-show.md-effect.popup1
@@ -253,8 +253,6 @@ dubaotiente.net##.adv
 dynadot.rsocdomains.com###video_player ~ div[id]
 dynadot.rsocdomains.com##.float-ck-center-lt
 ebookbkmt.com##.top-right
-enpanovara.com###popup-ad-box
-enpanovara.com##.banner-ad
 ephoto360.com##.ad-container
 ephoto360.com##.line-ads
 eva.vn##.banrpstn
@@ -507,7 +505,6 @@ phimdacap.tv###ads-popup
 phimdacap.tv###catfish
 phimhdc.com##.mp-adz
 phimhdcss.com##.mp-adz
-phimkhieudam.net##.xx-ads
 phimmoic.vc##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.fixed
 phimmoichillz.top###pm_quangcao
 phimmoichillz.top###preload
@@ -515,13 +512,13 @@ phimmoihd.shop##.\32 xl\:left-2.sm\:left-1.left-0.-translate-y-1\/2.z-40.top-1\/
 phimmoihd.shop##.\32 xl\:right-2.sm\:right-1.right-0.-translate-y-1\/2.z-40.top-1\/2.fixed
 phimmoihd.shop##.p-4.bg-black\/70.overflow-y-auto.justify-center.items-center.flex.z-\[70\].inset-0.fixed
 phimmoihd.shop##.pt-3.pb-1.px-2.z-\[60\].bottom-0.inset-x-0.fixed
-phimoinhat.sbs###mb-catfish
-phimoinhat.sbs###pc-catfish
-phimoinhat.sbs##.ad-container
-phimoinhat.sbs##.popUpBannerBox
 phimsexhayvne.com##.float-ck-center-lt
 phimsexsuong3x.net##.catfish-bottom
 phimtuoitho.tv##.pc-catfixx
+phimvs.sbs###mb-catfish
+phimvs.sbs###pc-catfish
+phimvs.sbs##.ad-container
+phimvs.sbs##.popUpBannerBox
 phunumoi.net.vn##div[id^="ads_"]
 phuongtrinhhoahoc.com##.fixed
 phuongtrinhhoahoc.com##.shadow-card + .mt-2
@@ -546,12 +543,12 @@ quatvn.here###popupBanner
 quatvn.here###popupOverlay
 quatvn.here###stickyFooterAds
 quatvn.here###topBannerAds
-rakhoizh.cc###wap_bottombanner
-rakhoizh.cc##.bookmaker-selector-container
-rakhoizh.cc##.btn-8xbet
-rakhoizh.cc##.btn-odds
-rakhoizh.cc##.footer-banner
-rakhoizh.cc##.sk_balloon
+rakhoizzd.cc###wap_bottombanner
+rakhoizzd.cc##.bookmaker-selector-container
+rakhoizzd.cc##.btn-8xbet
+rakhoizzd.cc##.btn-odds
+rakhoizzd.cc##.footer-banner
+rakhoizzd.cc##.sk_balloon
 reatimes.vn##div[class^="adv-"]
 rophim1.space##.sspp-area
 rophim10.asia##.adserver
@@ -570,24 +567,26 @@ rphang.land##div.samCodeUnit[data-position="footer_fixed"]
 rphang.land##div.samItem:has(video.topmobileads)
 sachmoi.net##.boxzilla-bottom-right-container
 sachmoi.net##[href^="https://gotrackecom.info"]
+safirasansor.com###popup-ad-box
+safirasansor.com##.banner-ad
 saostar.vn###mobi-top
 saostar.vn##.ads
 saostar.vn##.pc-bill
 sayhentai.cx##.float-ck-center-lt
+sexgai3x.net##.catfish-top
+sexgai3x.net##.catfix
+sexgai3x.net##.xx-ads
 sexhihi9x.biz##.catfish-bottom
 sexhihi9x.biz##.catfish-top
 sexhihi9x.biz##.xx-ads
-sexmupxinh.net##.catfish-top
-sexmupxinh.net##.catfix
-sexmupxinh.net##.xx-ads
 sexphimhayw.pro##.quangcaomobile
 sextop.asia###video_player ~ div[id]
 sextop.asia##div[style^="position:fixed;inset:0px;z-index:100000;"]
 sexviet69.cc##.float-ck-center-lt
-sexvietxl.com###vl-header-wrapper
-sexvietxl.com##.vl-underplayer-wrapper
-sexvietxl.com##.xx-ads
-sexvietxl.com##body>div
+sexviet88.ink###vl-header-wrapper
+sexviet88.ink##.vl-underplayer-wrapper
+sexviet88.ink##.xx-ads
+sexviet88.ink##body>div
 soha.vn##[id^="admzone"]
 sport5.vn##.afw-topbanner
 ss.90phut27.com###m-bet
@@ -689,9 +688,9 @@ tinmoi.vn##.ads-position
 tinnhanhchungkhoan.vn##.fyi
 tinxe.vn##.box-bound-midd-middetail.box-bound-midd
 toquoc.vn##.banner
-tramphim.beer##.min-h-screen>.fixed.select-none
-tramphim.beer##aside.fixed
-tramphim.beer##main>.fixed
+tramphim.sbs##.min-h-screen>.fixed.select-none
+tramphim.sbs##aside.fixed
+tramphim.sbs##main>.fixed
 truyenaudiocv.org##.col-xs-12>.ads-large
 truyenaudiocv.org##.js-editors-choice-slider.editors-choice-slider>.adsbygoogle
 truyenfull.live###header-ads-full
@@ -818,15 +817,6 @@ vtcnews.vn##.sys-ads
 vuonhoalan.net##.content_middle_rightbar
 webhoctienganh.com##.button-action-float-banner
 wikidichvn.com###flyer
-ww2.baprang.net##.BanerTop100
-ww2.baprang.net##.adv-300-right
-ww2.baprang.net##.banner-container
-ww2.baprang.net##.banner-preload
-ww2.baprang.net##.banner-preload-container
-ww2.baprang.net##.catfish-bottom
-ww2.baprang.net##.catfish-top
-ww2.baprang.net##a[rel="nofollow"]
-ww2.baprang.net##div[class^="catfish-"]
 www.2banh.vn##.grp-grp.header_wp
 www.2banh.vn##.lb_overlay
 www.7mvn666.com###bottomFixedDiv
@@ -835,6 +825,15 @@ www.7mvn666.com##tr[id^="word_"]
 www.asianbookie.org##a[href^="/cgi-bin/to.cgi"]
 www.asu.baby##.nhacai
 www.asu.baby##.nhacai2
+www.baprangtv.com##.BanerTop100
+www.baprangtv.com##.adv-300-right
+www.baprangtv.com##.banner-container
+www.baprangtv.com##.banner-preload
+www.baprangtv.com##.banner-preload-container
+www.baprangtv.com##.catfish-bottom
+www.baprangtv.com##.catfish-top
+www.baprangtv.com##a[rel="nofollow"]
+www.baprangtv.com##div[class^="catfish-"]
 www.clbgamesvn.com##.bannerBox
 www.clbgamesvn.com##.footerBanner
 www.clbgamesvn.com##center>[href*="tlink.vn"]
@@ -869,6 +868,7 @@ xehay.vn###banner3double
 xem1080.com##.banner-masthead
 xem20.net##.fixed
 xem20.net##.float-ck-center-lt
+xemphimsex.tube##.xx-ads
 xfast.sbs###overlay
 xiuren.org###bannerIn
 xiuren.org###exoIMFrame
