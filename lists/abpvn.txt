@@ -1,9 +1,9 @@
 ! Title: ABPVN
 ! Source: https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn.txt
 ! License: GPLv3, https://github.com/abpvn/abpvn
-! Converted: 2026-12-10 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Converted: 2026-12-11 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
 ! Domains: 69
-! Cosmetic: 824
+! Cosmetic: 817
 ||ad.vidverto.io^
 ||adcenter.cx^
 ||adflex.vn^
@@ -93,8 +93,6 @@ abysscdn.com##.jw-logo
 abysscdn.com##.playover
 afamily.vn##.afw-topbanner
 amlich.org##.banner-container
-anime.zazrakfilm.com###section_553754114
-anime.zazrakfilm.com##.section-catfish
 anime47.best###qc_clgt
 anime47.best###swiper-wrapper
 animehay17.site###catfish
@@ -198,13 +196,13 @@ clipphot.co##.mini-player
 coinphoton.com##.header-fix-ads
 coinphoton.com##.lepopup-popup-container
 coinphoton.com##.lepopup-popup-overlay
-coiphim.autos##.ad-floater
-coiphim.autos##.ads
-coiphim.autos##.banner
-coiphim.autos##.popunder-link
-coiphim.autos##.promotion-popup
-coiphim.autos##.video-ad-layer
-coiphim.autos##li.special.parent
+coiphim.rest##.ad-floater
+coiphim.rest##.ads
+coiphim.rest##.banner
+coiphim.rest##.popunder-link
+coiphim.rest##.promotion-popup
+coiphim.rest##.video-ad-layer
+coiphim.rest##li.special.parent
 colatv45.live###catfish-ad
 colatv45.live##.blv-follow-btn
 colatv45.live##.btn-primary.btn
@@ -224,6 +222,8 @@ contuhoc.com##a[rel="noopener noreferrer"]
 cryptoviet.com##.widget-wrap.widget_text
 damconuong.cafe##.catfish-ad
 damconuong.cafe##a[rel="nofollow"]
+dandepadua.com###popup-ad-box
+dandepadua.com##.banner-ad
 dantri.com.vn###bannerMasthead
 dantri.com.vn###desktop-home-top-page
 dantri.com.vn###mobile-home-middle-1
@@ -457,7 +457,7 @@ motchilltvphim.com###popup_banner_beta
 motchilltvphim.com##.sda-catfish
 motchillw.ac##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.fixed
 motchillxe.cc##.overlay-1
-motphimchilll.help###catfish_ad_top
+motphimchilll.best###catfish_ad_top
 motphimz.to##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.fixed
 nettruyen17s.com##.ad_info
 nettruyen17s.com##.ads_insert_shop
@@ -543,12 +543,12 @@ quatvn.here###popupBanner
 quatvn.here###popupOverlay
 quatvn.here###stickyFooterAds
 quatvn.here###topBannerAds
-rakhoizzd.cc###wap_bottombanner
-rakhoizzd.cc##.bookmaker-selector-container
-rakhoizzd.cc##.btn-8xbet
-rakhoizzd.cc##.btn-odds
-rakhoizzd.cc##.footer-banner
-rakhoizzd.cc##.sk_balloon
+rakhoizzc.cc###wap_bottombanner
+rakhoizzc.cc##.bookmaker-selector-container
+rakhoizzc.cc##.btn-8xbet
+rakhoizzc.cc##.btn-odds
+rakhoizzc.cc##.footer-banner
+rakhoizzc.cc##.sk_balloon
 reatimes.vn##div[class^="adv-"]
 rophim1.space##.sspp-area
 rophim10.asia##.adserver
@@ -567,18 +567,16 @@ rphang.land##div.samCodeUnit[data-position="footer_fixed"]
 rphang.land##div.samItem:has(video.topmobileads)
 sachmoi.net##.boxzilla-bottom-right-container
 sachmoi.net##[href^="https://gotrackecom.info"]
-safirasansor.com###popup-ad-box
-safirasansor.com##.banner-ad
 saostar.vn###mobi-top
 saostar.vn##.ads
 saostar.vn##.pc-bill
 sayhentai.cx##.float-ck-center-lt
-sexgai3x.net##.catfish-top
-sexgai3x.net##.catfix
-sexgai3x.net##.xx-ads
-sexhihi9x.biz##.catfish-bottom
-sexhihi9x.biz##.catfish-top
-sexhihi9x.biz##.xx-ads
+sexhihi18.biz##.catfish-bottom
+sexhihi18.biz##.catfish-top
+sexhihi18.biz##.xx-ads
+sexnhanh3x.net##.catfish-top
+sexnhanh3x.net##.catfix
+sexnhanh3x.net##.xx-ads
 sexphimhayw.pro##.quangcaomobile
 sextop.asia###video_player ~ div[id]
 sextop.asia##div[style^="position:fixed;inset:0px;z-index:100000;"]
@@ -813,6 +811,7 @@ voz.vn##[data-dest="placeholder"]
 voz.vn##div.message--post
 voz.vn##div[style]:has(.adsbypubpower)
 vozer.net##.Notices.PanelScroller
+vphimsex.net##.xx-ads
 vtcnews.vn##.sys-ads
 vuonhoalan.net##.content_middle_rightbar
 webhoctienganh.com##.button-action-float-banner
@@ -853,6 +852,8 @@ www.saostar.vn###pc-bill-top-1
 www.sieutamphim.cloud###scriptDiv
 www.toptruyenzone15.com##.advertisement
 www.vnjpclub.com##.vnjp-ad-slot
+www.zazrakfilm.com###section_553754114
+www.zazrakfilm.com##.section-catfish
 x.chinav.sex###cashfit-banner-host
 x.chinav.sex##.adbox
 x.chinav.sex##.banner-container
@@ -868,7 +869,6 @@ xehay.vn###banner3double
 xem1080.com##.banner-masthead
 xem20.net##.fixed
 xem20.net##.float-ck-center-lt
-xemphimsex.tube##.xx-ads
 xfast.sbs###overlay
 xiuren.org###bannerIn
 xiuren.org###exoIMFrame
@@ -880,13 +880,6 @@ xnhau.sale##.spot
 xnxx.com###content-ad-top-zone
 xoilac.livecdnem.com##.odds-button
 xoilac.livecdnem.com##.odds-button2
-xoilac365xl.cc###wap_bottombanner
-xoilac365xl.cc##.as-hide-popup-chat
-xoilac365xl.cc##.bookmaker-selector-container
-xoilac365xl.cc##.btn-8xbet
-xoilac365xl.cc##.btn-odds
-xoilac365xl.cc##.footer-banner
-xoilac365xl.cc##.sk_balloon
 xphimsexvl.com##.quangcaomobile
 yanhh3d.you###catfish-ads
 ybox.vn###ybox-H1>div[style]
