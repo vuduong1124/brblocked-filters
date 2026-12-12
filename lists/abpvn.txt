@@ -1,7 +1,7 @@
 ! Title: ABPVN
 ! Source: https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn.txt
 ! License: GPLv3, https://github.com/abpvn/abpvn
-! Converted: 2026-12-11 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Converted: 2026-12-12 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
 ! Domains: 69
 ! Cosmetic: 817
 ||ad.vidverto.io^
@@ -532,9 +532,9 @@ plcdn.xyz##.odds-button2
 qdnd.vn##.box-banner
 qmanga.art##.gwd-banner-image
 qmh.garden###catfish-ad-banner
-qmhv3.beer##.global-sticky-ads
-qmhv3.beer##.header>app-banner
-qmhv3.beer##.p-4.justify-center.items-center.flex.backdrop-blur-sm.bg-black\/80.z-\[9999\].inset-0.fixed
+qmhv3.buzz##.global-sticky-ads
+qmhv3.buzz##.header>app-banner
+qmhv3.buzz##.p-4.justify-center.items-center.flex.backdrop-blur-sm.bg-black\/80.z-\[9999\].inset-0.fixed
 quantrimang.com###adrighttop
 quantrimang.com###adsposttop
 quantrimang.com##.adbox
@@ -543,28 +543,28 @@ quatvn.here###popupBanner
 quatvn.here###popupOverlay
 quatvn.here###stickyFooterAds
 quatvn.here###topBannerAds
-rakhoizzc.cc###wap_bottombanner
-rakhoizzc.cc##.bookmaker-selector-container
-rakhoizzc.cc##.btn-8xbet
-rakhoizzc.cc##.btn-odds
-rakhoizzc.cc##.footer-banner
-rakhoizzc.cc##.sk_balloon
+rakhoizm.cc###wap_bottombanner
+rakhoizm.cc##.bookmaker-selector-container
+rakhoizm.cc##.btn-8xbet
+rakhoizm.cc##.btn-odds
+rakhoizm.cc##.footer-banner
+rakhoizm.cc##.sk_balloon
 reatimes.vn##div[class^="adv-"]
 rophim1.space##.sspp-area
 rophim10.asia##.adserver
 rophim10.asia##.mt-3.topics-line.topics-grid.topics-list
 rophimz.to##.sspp-area
 rophimz.top##.float-ck-center-lt
-rphang.land###aboveFirstPost
-rphang.land##.bbMediaWrapper-inner>.samCodeUnit
-rphang.land##.js-replyNewMessageContainer.block-body>div.samCodeUnit>.samItem
-rphang.land##.p-body-pageContent>.samCodeUnit
-rphang.land##.p-footer
-rphang.land##.samVideoOverlay
-rphang.land##.topmobileads
-rphang.land##body>.samCodeUnit
-rphang.land##div.samCodeUnit[data-position="footer_fixed"]
-rphang.land##div.samItem:has(video.topmobileads)
+rphang.bid###aboveFirstPost
+rphang.bid##.bbMediaWrapper-inner>.samCodeUnit
+rphang.bid##.js-replyNewMessageContainer.block-body>div.samCodeUnit>.samItem
+rphang.bid##.p-body-pageContent>.samCodeUnit
+rphang.bid##.p-footer
+rphang.bid##.samVideoOverlay
+rphang.bid##.topmobileads
+rphang.bid##body>.samCodeUnit
+rphang.bid##div.samCodeUnit[data-position="footer_fixed"]
+rphang.bid##div.samItem:has(video.topmobileads)
 sachmoi.net##.boxzilla-bottom-right-container
 sachmoi.net##[href^="https://gotrackecom.info"]
 saostar.vn###mobi-top
@@ -574,9 +574,9 @@ sayhentai.cx##.float-ck-center-lt
 sexhihi18.biz##.catfish-bottom
 sexhihi18.biz##.catfish-top
 sexhihi18.biz##.xx-ads
-sexnhanh3x.net##.catfish-top
-sexnhanh3x.net##.catfix
-sexnhanh3x.net##.xx-ads
+sexmupxinh.pro##.catfish-top
+sexmupxinh.pro##.catfix
+sexmupxinh.pro##.xx-ads
 sexphimhayw.pro##.quangcaomobile
 sextop.asia###video_player ~ div[id]
 sextop.asia##div[style^="position:fixed;inset:0px;z-index:100000;"]
@@ -874,9 +874,9 @@ xiuren.org###bannerIn
 xiuren.org###exoIMFrame
 xiuren.org###nativeAds_1505931906161
 xiuren.org##div[id^="exo_slider_"]
-xnhau.sale##.fp-ui>div[style]
-xnhau.sale##.sponsor
-xnhau.sale##.spot
+xnhau.nz##.fp-ui>div[style]
+xnhau.nz##.sponsor
+xnhau.nz##.spot
 xnxx.com###content-ad-top-zone
 xoilac.livecdnem.com##.odds-button
 xoilac.livecdnem.com##.odds-button2

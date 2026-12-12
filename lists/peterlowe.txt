@@ -1,8 +1,8 @@
 ! Title: Peter Lowe
 ! Source: https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext
 ! License: https://pgl.yoyo.org/adservers/policy.php
-! Converted: 2026-12-11 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
-! Domains: 3566
+! Converted: 2026-12-12 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Domains: 3560
 ! Cosmetic: 0
 ||1-1ads.com^
 ||101com.com^
@@ -195,7 +195,6 @@
 ||adcel.co^
 ||adcell.de^
 ||adcenter.net^
-||adclick.com^
 ||adclient1.tucows.com^
 ||adcolony.com^
 ||adcomplete.com^
@@ -674,7 +673,6 @@
 ||adserver.pressboard.ca^
 ||adserver.sanomawsoy.fi^
 ||adserver.sciflicks.com^
-||adserver.scr.sk^
 ||adserver.smgfiles.com^
 ||adserver.trojaner-info.de^
 ||adserver.tupolska.com^
@@ -694,6 +692,7 @@
 ||adservingfront.com^
 ||adservrs.com^
 ||adservrs.com.edgekey.net^
+||adsfac.eu^
 ||adsfac.net^
 ||adshrink.it^
 ||adside.com^
@@ -852,7 +851,6 @@
 ||amazingcounters.com^
 ||amazon-adsystem.com^
 ||americash.com^
-||amidsttruly.com^
 ||ampscamp.net^
 ||amung.us^
 ||analytics-fe.digital-cloud-prem.medallia.eu^
@@ -1217,7 +1215,6 @@
 ||cherriescare.com^
 ||childlikecrowd.com^
 ||chillingtofu.com^
-||chitika.net^
 ||chubbycreature.com^
 ||citrusad.net^
 ||cityads.telus.net^
@@ -1342,7 +1339,6 @@
 ||compactbanner.com^
 ||comparereaction.com^
 ||compilework.com^
-||comprabanner.it^
 ||conditionchange.com^
 ||conductrics.com^
 ||confiant-integrations.net^
@@ -1475,7 +1471,6 @@
 ||dev.visualwebsiteoptimizer.com^
 ||dewdroplagoon.com^
 ||dianomi.com^
-||dicecandies.com^
 ||didtheyreadit.com^
 ||digestiondrawer.com^
 ||digital-ads.s3.amazonaws.com^
@@ -2280,6 +2275,7 @@
 ||monkeyapes.com^
 ||monsterpops.com^
 ||mookie1.com^
+||moonwager.com^
 ||mopub.com^
 ||morefolks.com^
 ||motionlessmeeting.com^
@@ -2580,7 +2576,6 @@
 ||powerium.net^
 ||ppc.adhere.marchex.com^
 ||pr-star.de^
-||praddpro.de^
 ||prchecker.info^
 ||prebid.org^
 ||predictad.com^
@@ -2896,7 +2891,6 @@
 ||shrillspoon.com^
 ||shxtrk.com^
 ||sicksmash.com^
-||sidebar.angelfire.com^
 ||signalayer.com^
 ||signalszone.com^
 ||sillyscrew.com^
