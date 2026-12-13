@@ -1,7 +1,7 @@
 ! Title: ABPVN
 ! Source: https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn.txt
 ! License: GPLv3, https://github.com/abpvn/abpvn
-! Converted: 2026-12-12 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Converted: 2026-12-13 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
 ! Domains: 69
 ! Cosmetic: 817
 ||ad.vidverto.io^
@@ -222,8 +222,6 @@ contuhoc.com##a[rel="noopener noreferrer"]
 cryptoviet.com##.widget-wrap.widget_text
 damconuong.cafe##.catfish-ad
 damconuong.cafe##a[rel="nofollow"]
-dandepadua.com###popup-ad-box
-dandepadua.com##.banner-ad
 dantri.com.vn###bannerMasthead
 dantri.com.vn###desktop-home-top-page
 dantri.com.vn###mobile-home-middle-1
@@ -422,6 +420,8 @@ loigiaihay.com##div[style="margin: 10px 0 5px 0; min-height: 250px;"]
 luatduonggia.vn##.ads-tags
 luatduonggia.vn##.img_side_bar
 luatduonggia.vn##.poka-image
+lulea-swedishlapland.com###popup-ad-box
+lulea-swedishlapland.com##.banner-ad
 lxmanga.top##.sticky-footer
 mamphim.space##.modal-backdrop
 mamphim.space##.sspp-area
@@ -571,9 +571,6 @@ saostar.vn###mobi-top
 saostar.vn##.ads
 saostar.vn##.pc-bill
 sayhentai.cx##.float-ck-center-lt
-sexhihi18.biz##.catfish-bottom
-sexhihi18.biz##.catfish-top
-sexhihi18.biz##.xx-ads
 sexmupxinh.pro##.catfish-top
 sexmupxinh.pro##.catfix
 sexmupxinh.pro##.xx-ads
@@ -727,6 +724,9 @@ tv.manhvl.com##.col-lg-4.hidden-xs.d-flex.flex-column.address-wrap
 tv.manhvl.com##.float-right
 tv.manhvl.com##a[rel="nofollow"]
 tvso1.com##[class*="_banner"]
+txsexhihi.com##.catfish-bottom
+txsexhihi.com##.catfish-top
+txsexhihi.com##.xx-ads
 universalwindscreens.co.uk##.banner-fixed
 v4u.vn##.Flagrow-Ads-under-header
 vailonxx.me###ab_ctl
