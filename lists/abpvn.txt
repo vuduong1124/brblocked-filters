@@ -1,7 +1,7 @@
 ! Title: ABPVN
 ! Source: https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn.txt
 ! License: GPLv3, https://github.com/abpvn/abpvn
-! Converted: 2026-12-13 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Converted: 2026-12-14 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
 ! Domains: 69
 ! Cosmetic: 817
 ||ad.vidverto.io^
@@ -196,13 +196,13 @@ clipphot.co##.mini-player
 coinphoton.com##.header-fix-ads
 coinphoton.com##.lepopup-popup-container
 coinphoton.com##.lepopup-popup-overlay
-coiphim.rest##.ad-floater
-coiphim.rest##.ads
-coiphim.rest##.banner
-coiphim.rest##.popunder-link
-coiphim.rest##.promotion-popup
-coiphim.rest##.video-ad-layer
-coiphim.rest##li.special.parent
+coiphim.boats##.ad-floater
+coiphim.boats##.ads
+coiphim.boats##.banner
+coiphim.boats##.popunder-link
+coiphim.boats##.promotion-popup
+coiphim.boats##.video-ad-layer
+coiphim.boats##li.special.parent
 colatv45.live###catfish-ad
 colatv45.live##.blv-follow-btn
 colatv45.live##.btn-primary.btn
@@ -368,7 +368,7 @@ idpvn.com##[id^="idpvn-"]
 ipatool.codevn.net##.ad-left
 ipatool.codevn.net##.ad-right
 javgiga.wordpress.com##.pum-overlay
-javhdz.shop##.catfish-bottom
+javhdz.to##.catfish-bottom
 javtiful.com###latest-censored-videos>.row>div.pb-3.col:nth-of-type(1)
 javtopxx2.com###fbox-background
 javtopxx2.com##.logo-player
@@ -543,17 +543,17 @@ quatvn.here###popupBanner
 quatvn.here###popupOverlay
 quatvn.here###stickyFooterAds
 quatvn.here###topBannerAds
-rakhoizm.cc###wap_bottombanner
-rakhoizm.cc##.bookmaker-selector-container
-rakhoizm.cc##.btn-8xbet
-rakhoizm.cc##.btn-odds
-rakhoizm.cc##.footer-banner
-rakhoizm.cc##.sk_balloon
+rakhoizbn.cc###wap_bottombanner
+rakhoizbn.cc##.bookmaker-selector-container
+rakhoizbn.cc##.btn-8xbet
+rakhoizbn.cc##.btn-odds
+rakhoizbn.cc##.footer-banner
+rakhoizbn.cc##.sk_balloon
 reatimes.vn##div[class^="adv-"]
 rophim1.space##.sspp-area
 rophim10.asia##.adserver
 rophim10.asia##.mt-3.topics-line.topics-grid.topics-list
-rophimz.to##.sspp-area
+rophimz.id##.sspp-area
 rophimz.top##.float-ck-center-lt
 rphang.bid###aboveFirstPost
 rphang.bid##.bbMediaWrapper-inner>.samCodeUnit
@@ -571,9 +571,9 @@ saostar.vn###mobi-top
 saostar.vn##.ads
 saostar.vn##.pc-bill
 sayhentai.cx##.float-ck-center-lt
-sexmupxinh.pro##.catfish-top
-sexmupxinh.pro##.catfix
-sexmupxinh.pro##.xx-ads
+sexmupxinh.cc##.catfish-top
+sexmupxinh.cc##.catfix
+sexmupxinh.cc##.xx-ads
 sexphimhayw.pro##.quangcaomobile
 sextop.asia###video_player ~ div[id]
 sextop.asia##div[style^="position:fixed;inset:0px;z-index:100000;"]
