@@ -1,7 +1,7 @@
 ! Title: ABPVN
 ! Source: https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn.txt
 ! License: GPLv3, https://github.com/abpvn/abpvn
-! Converted: 2026-12-14 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Converted: 2026-12-15 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
 ! Domains: 69
 ! Cosmetic: 817
 ||ad.vidverto.io^
@@ -121,6 +121,7 @@ animevietsub.zone##.pc-catfixx
 antt.vn##.ads
 api.anime3s.com##.t_logo
 audiotruyenfull.com##.code-block-24.code-block
+aukin.org##.sspp-area
 autodaily.vn###banner3double
 autopro.com.vn##.admicro
 autopro.com.vn##.pushed
@@ -196,13 +197,13 @@ clipphot.co##.mini-player
 coinphoton.com##.header-fix-ads
 coinphoton.com##.lepopup-popup-container
 coinphoton.com##.lepopup-popup-overlay
-coiphim.boats##.ad-floater
-coiphim.boats##.ads
-coiphim.boats##.banner
-coiphim.boats##.popunder-link
-coiphim.boats##.promotion-popup
-coiphim.boats##.video-ad-layer
-coiphim.boats##li.special.parent
+coiphim.pics##.ad-floater
+coiphim.pics##.ads
+coiphim.pics##.banner
+coiphim.pics##.popunder-link
+coiphim.pics##.promotion-popup
+coiphim.pics##.video-ad-layer
+coiphim.pics##li.special.parent
 colatv45.live###catfish-ad
 colatv45.live##.blv-follow-btn
 colatv45.live##.btn-primary.btn
@@ -420,8 +421,6 @@ loigiaihay.com##div[style="margin: 10px 0 5px 0; min-height: 250px;"]
 luatduonggia.vn##.ads-tags
 luatduonggia.vn##.img_side_bar
 luatduonggia.vn##.poka-image
-lulea-swedishlapland.com###popup-ad-box
-lulea-swedishlapland.com##.banner-ad
 lxmanga.top##.sticky-footer
 mamphim.space##.modal-backdrop
 mamphim.space##.sspp-area
@@ -457,8 +456,10 @@ motchilltvphim.com###popup_banner_beta
 motchilltvphim.com##.sda-catfish
 motchillw.ac##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.fixed
 motchillxe.cc##.overlay-1
-motphimchilll.best###catfish_ad_top
+motphimchilll.rest###catfish_ad_top
 motphimz.to##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.fixed
+myhotelphuket.com###popup-ad-box
+myhotelphuket.com##.banner-ad
 nettruyen17s.com##.ad_info
 nettruyen17s.com##.ads_insert_shop
 nettruyenar.com##.banner
@@ -513,7 +514,7 @@ phimmoihd.shop##.\32 xl\:right-2.sm\:right-1.right-0.-translate-y-1\/2.z-40.top-
 phimmoihd.shop##.p-4.bg-black\/70.overflow-y-auto.justify-center.items-center.flex.z-\[70\].inset-0.fixed
 phimmoihd.shop##.pt-3.pb-1.px-2.z-\[60\].bottom-0.inset-x-0.fixed
 phimsexhayvne.com##.float-ck-center-lt
-phimsexsuong3x.net##.catfish-bottom
+phimsexmoi3xs.net##.catfish-bottom
 phimtuoitho.tv##.pc-catfixx
 phimvs.sbs###mb-catfish
 phimvs.sbs###pc-catfish
@@ -543,37 +544,37 @@ quatvn.here###popupBanner
 quatvn.here###popupOverlay
 quatvn.here###stickyFooterAds
 quatvn.here###topBannerAds
-rakhoizbn.cc###wap_bottombanner
-rakhoizbn.cc##.bookmaker-selector-container
-rakhoizbn.cc##.btn-8xbet
-rakhoizbn.cc##.btn-odds
-rakhoizbn.cc##.footer-banner
-rakhoizbn.cc##.sk_balloon
+rakhoizp.cc###wap_bottombanner
+rakhoizp.cc##.bookmaker-selector-container
+rakhoizp.cc##.btn-8xbet
+rakhoizp.cc##.btn-odds
+rakhoizp.cc##.footer-banner
+rakhoizp.cc##.sk_balloon
 reatimes.vn##div[class^="adv-"]
 rophim1.space##.sspp-area
 rophim10.asia##.adserver
 rophim10.asia##.mt-3.topics-line.topics-grid.topics-list
-rophimz.id##.sspp-area
 rophimz.top##.float-ck-center-lt
-rphang.bid###aboveFirstPost
-rphang.bid##.bbMediaWrapper-inner>.samCodeUnit
-rphang.bid##.js-replyNewMessageContainer.block-body>div.samCodeUnit>.samItem
-rphang.bid##.p-body-pageContent>.samCodeUnit
-rphang.bid##.p-footer
-rphang.bid##.samVideoOverlay
-rphang.bid##.topmobileads
-rphang.bid##body>.samCodeUnit
-rphang.bid##div.samCodeUnit[data-position="footer_fixed"]
-rphang.bid##div.samItem:has(video.topmobileads)
+rphang.life###aboveFirstPost
+rphang.life##.bbMediaWrapper-inner>.samCodeUnit
+rphang.life##.js-replyNewMessageContainer.block-body>div.samCodeUnit>.samItem
+rphang.life##.p-body-pageContent>.samCodeUnit
+rphang.life##.p-footer
+rphang.life##.samVideoOverlay
+rphang.life##.topmobileads
+rphang.life##body>.samCodeUnit
+rphang.life##div.samCodeUnit[data-position="footer_fixed"]
+rphang.life##div.samItem:has(video.topmobileads)
 sachmoi.net##.boxzilla-bottom-right-container
 sachmoi.net##[href^="https://gotrackecom.info"]
 saostar.vn###mobi-top
 saostar.vn##.ads
 saostar.vn##.pc-bill
 sayhentai.cx##.float-ck-center-lt
-sexmupxinh.cc##.catfish-top
-sexmupxinh.cc##.catfix
-sexmupxinh.cc##.xx-ads
+sexhayvn.pro##.xx-ads
+sexmupxinh.net##.catfish-top
+sexmupxinh.net##.catfix
+sexmupxinh.net##.xx-ads
 sexphimhayw.pro##.quangcaomobile
 sextop.asia###video_player ~ div[id]
 sextop.asia##div[style^="position:fixed;inset:0px;z-index:100000;"]
@@ -724,9 +725,6 @@ tv.manhvl.com##.col-lg-4.hidden-xs.d-flex.flex-column.address-wrap
 tv.manhvl.com##.float-right
 tv.manhvl.com##a[rel="nofollow"]
 tvso1.com##[class*="_banner"]
-txsexhihi.com##.catfish-bottom
-txsexhihi.com##.catfish-top
-txsexhihi.com##.xx-ads
 universalwindscreens.co.uk##.banner-fixed
 v4u.vn##.Flagrow-Ads-under-header
 vailonxx.me###ab_ctl
@@ -811,7 +809,6 @@ voz.vn##[data-dest="placeholder"]
 voz.vn##div.message--post
 voz.vn##div[style]:has(.adsbypubpower)
 vozer.net##.Notices.PanelScroller
-vphimsex.net##.xx-ads
 vtcnews.vn##.sys-ads
 vuonhoalan.net##.content_middle_rightbar
 webhoctienganh.com##.button-action-float-banner
@@ -852,8 +849,6 @@ www.saostar.vn###pc-bill-top-1
 www.sieutamphim.cloud###scriptDiv
 www.toptruyenzone15.com##.advertisement
 www.vnjpclub.com##.vnjp-ad-slot
-www.zazrakfilm.com###section_553754114
-www.zazrakfilm.com##.section-catfish
 x.chinav.sex###cashfit-banner-host
 x.chinav.sex##.adbox
 x.chinav.sex##.banner-container
@@ -881,12 +876,17 @@ xnxx.com###content-ad-top-zone
 xoilac.livecdnem.com##.odds-button
 xoilac.livecdnem.com##.odds-button2
 xphimsexvl.com##.quangcaomobile
+xxsexhihi.cc##.catfish-bottom
+xxsexhihi.cc##.catfish-top
+xxsexhihi.cc##.xx-ads
 yanhh3d.you###catfish-ads
 ybox.vn###ybox-H1>div[style]
 ycongnghe.com##.td-container-wrap.td-logo-wrap-full.td-banner-wrap-full
 ycongnghe.com##.td-crumb-container
 yeah1.com##.Float_ads
 yeah1.com##[id^="zone-ads"]
+zazrakfilm.com###section_553754114
+zazrakfilm.com##.section-catfish
 znews.vn###Zingnews_SiteHeader
 znews.vn##.banner-slider-wrapper
 znews.vn##.znews-banner
