@@ -1,8 +1,8 @@
 ! Title: AdAway
 ! Source: https://adaway.org/hosts.txt
 ! License: CC BY 3.0, https://github.com/AdAway/adaway.github.io
-! Converted: 2026-09-30 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
-! Domains: 4267
+! Converted: 2026-12-16 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Domains: 4265
 ! Cosmetic: 0
 ||113vod-adaptive.akamaized.net^
 ||15.taboola.com^
@@ -1324,7 +1324,6 @@
 ||cdn.ayads.co^
 ||cdn.bizible.com^
 ||cdn.blisspointmedia.com^
-||cdn.bluebillywig.com^
 ||cdn.bluecore.com^
 ||cdn.boomtrain.com^
 ||cdn.brandmetrics.com^
@@ -4224,7 +4223,6 @@
 ||www.tapresearch.com^
 ||www.tns-counter.ru^
 ||www.ugdturner.com^
-||www.usefomo.com^
 ||www.zergnet.com^
 ||www9.smartadserver.com^
 ||wzrkt.com^
