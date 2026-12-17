@@ -1,6 +1,6 @@
 # sha256	file	domains	cosmetic	updated	title	description
 995624a112eecdb6d2b64431889776b75335b8b0371f1a99e9696309e480141b	hostsvn.txt	9368	0	2026-12-07	hostsVN	Quảng cáo và web lừa đảo ở Việt Nam
 91059548ef11eda92fa5cf3a96c24f16f4306975964c739db0688cf53282bfb8	adaway.txt	4265	0	2026-12-16	AdAway	Danh sách của app AdAway
-931ac755990228660810f1f50ec90561f66173481ad5009181f9c4b12fe09e29	peterlowe.txt	3566	0	2026-12-14	Peter Lowe	Danh sách nhỏ, ít chặn nhầm
-df52597374854ba64687bebe3c8f1f0d940c200cdaf7367919cb946f5c572281	easylist.txt	50478	16550	2026-12-16	EasyList	Chuẩn của uBlock/AdBlock: domain và ẩn phần tử theo site
+dd21e014bf230ae32e3db1c3ac2ed8683f2646e7661175285ef3011b290e4c2c	peterlowe.txt	3565	0	2026-12-17	Peter Lowe	Danh sách nhỏ, ít chặn nhầm
+13902bd166ccc9bc1626528a1ec31a0670dfda925c316ac063ad31720839aa85	easylist.txt	50729	16554	2026-12-17	EasyList	Chuẩn của uBlock/AdBlock: domain và ẩn phần tử theo site
 1eaa7df7edf182139beb04485371a06c213e08739b004255ebbcb54f1a9c4f0f	abpvn.txt	68	815	2026-12-16	ABPVN	Chuyên site Việt Nam
