@@ -2,7 +2,7 @@
 ! Source: https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext
 ! License: https://pgl.yoyo.org/adservers/policy.php
 ! Converted: 2026-12-17 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
-! Domains: 3565
+! Domains: 3569
 ! Cosmetic: 0
 ||1-1ads.com^
 ||101com.com^
@@ -596,6 +596,7 @@
 ||ads1.virtual-nights.com^
 ||ads10.speedbit.com^
 ||ads180.com^
+||ads2-adnow.com^
 ||ads2.contentabc.com^
 ||ads2.femmefab.nl^
 ||ads2.gamecity.net^
@@ -689,6 +690,7 @@
 ||adservice.google.com^
 ||adservice.google.com.mt^
 ||adserving.unibet.com^
+||adservingfactory.com^
 ||adservingfront.com^
 ||adservrs.com^
 ||adservrs.com.edgekey.net^
@@ -1596,6 +1598,7 @@
 ||evencoating.com^
 ||eventexistence.com^
 ||events-eu.freshsuccess.com^
+||events-temp.artlist.io^
 ||events-us.freshsuccess.com^
 ||events.hotjar.io^
 ||everestads.net^
@@ -3345,6 +3348,7 @@
 ||tumbleicicle.com^
 ||turboadv.com^
 ||turn.com^
+||tvscipixel.com^
 ||twelvedawn.com^
 ||twisty.net^
 ||twittad.com^
