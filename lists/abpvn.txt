@@ -1,7 +1,7 @@
 ! Title: ABPVN
 ! Source: https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn.txt
 ! License: GPLv3, https://github.com/abpvn/abpvn
-! Converted: 2026-12-18 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Converted: 2026-12-19 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
 ! Domains: 68
 ! Cosmetic: 816
 ||ad.vidverto.io^
@@ -394,6 +394,7 @@ kienthuc.net.vn##.ads
 kienthuc.net.vn##.sponsor-zone
 kinhtedothi.vn##.top-banner-mobile
 kinhtedothi.vn##[id^="adv"]
+kphimsex.com##.xx-ads
 laalmirchitakeaway.co.uk##.banner-preload
 laalmirchitakeaway.co.uk##.catfish-bottom
 laalmirchitakeaway.co.uk##.catfish-top
@@ -540,15 +541,15 @@ quatvn.here###popupBanner
 quatvn.here###popupOverlay
 quatvn.here###stickyFooterAds
 quatvn.here###topBannerAds
-raimentboon.com###popup-ad-box
-raimentboon.com##.banner-ad
-rakhoizbo.cc###wap_bottombanner
-rakhoizbo.cc##.bookmaker-selector-container
-rakhoizbo.cc##.btn-8xbet
-rakhoizbo.cc##.btn-odds
-rakhoizbo.cc##.footer-banner
-rakhoizbo.cc##.sk_balloon
+rakhoizs.cc###wap_bottombanner
+rakhoizs.cc##.bookmaker-selector-container
+rakhoizs.cc##.btn-8xbet
+rakhoizs.cc##.btn-odds
+rakhoizs.cc##.footer-banner
+rakhoizs.cc##.sk_balloon
 reatimes.vn##div[class^="adv-"]
+rettiginc.com###popup-ad-box
+rettiginc.com##.banner-ad
 rophim1.space##.sspp-area
 rophimz.top##.float-ck-center-lt
 rophimz.vc##.sspp-area
@@ -568,7 +569,6 @@ saostar.vn###mobi-top
 saostar.vn##.ads
 saostar.vn##.pc-bill
 sayhentai.cx##.float-ck-center-lt
-sexmoihay.net##.xx-ads
 sexmupxinh.net##.catfish-top
 sexmupxinh.net##.catfix
 sexmupxinh.net##.xx-ads
@@ -718,10 +718,6 @@ tuoitre.vn##.banner-top
 tuoitre.vn##.box-qad
 tuoitre.vn##.content-amuasam
 tuoitre.vn##.section__r-vietlot
-tv.manhvl.com###adstop2
-tv.manhvl.com##.col-lg-4.hidden-xs.d-flex.flex-column.address-wrap
-tv.manhvl.com##.float-right
-tv.manhvl.com##a[rel="nofollow"]
 universalwindscreens.co.uk##.banner-fixed
 v4u.vn##.Flagrow-Ads-under-header
 vailonxx.me###ab_ctl
@@ -777,6 +773,9 @@ vietnammedia.vnanet.vn##[href*="bit.ly"]
 vietnamnet.vn##.vmcadszone
 vietq.vn##section.mar20:nth-of-type(2)
 vietq.vn##section.mar20:nth-of-type(4)
+vlsexhihi.me##.catfish-bottom
+vlsexhihi.me##.catfish-top
+vlsexhihi.me##.xx-ads
 vlxxhot.net###ab_ctl
 vlxxhot.net##.adx1
 vn-motchill.com###vl-header-adx
@@ -818,15 +817,15 @@ www.7mvn666.com##tr[id^="word_"]
 www.asianbookie.org##a[href^="/cgi-bin/to.cgi"]
 www.asu.baby##.nhacai
 www.asu.baby##.nhacai2
-www.baprang1.com##.BanerTop100
-www.baprang1.com##.adv-300-right
-www.baprang1.com##.banner-container
-www.baprang1.com##.banner-preload
-www.baprang1.com##.banner-preload-container
-www.baprang1.com##.catfish-bottom
-www.baprang1.com##.catfish-top
-www.baprang1.com##a[rel="nofollow"]
-www.baprang1.com##div[class^="catfish-"]
+www.baprang2.com##.BanerTop100
+www.baprang2.com##.adv-300-right
+www.baprang2.com##.banner-container
+www.baprang2.com##.banner-preload
+www.baprang2.com##.banner-preload-container
+www.baprang2.com##.catfish-bottom
+www.baprang2.com##.catfish-top
+www.baprang2.com##a[rel="nofollow"]
+www.baprang2.com##div[class^="catfish-"]
 www.clbgamesvn.com##.bannerBox
 www.clbgamesvn.com##.footerBanner
 www.clbgamesvn.com##center>[href*="tlink.vn"]
@@ -845,7 +844,11 @@ www.saostar.vn###pc-bill-top
 www.saostar.vn###pc-bill-top-1
 www.sieutamphim.cloud###scriptDiv
 www.toptruyenzone15.com##.advertisement
+www.tvmanh.com###adstop2
+www.tvmanh.com##.col-lg-4.hidden-xs.d-flex.flex-column.address-wrap
+www.tvmanh.com##.float-right
 www.tvmanh.com##[class*="_banner"]
+www.tvmanh.com##a[rel="nofollow"]
 www.vnjpclub.com##.vnjp-ad-slot
 x.chinav.sex###cashfit-banner-host
 x.chinav.sex##.adbox
@@ -867,16 +870,13 @@ xiuren.org###bannerIn
 xiuren.org###exoIMFrame
 xiuren.org###nativeAds_1505931906161
 xiuren.org##div[id^="exo_slider_"]
-xnhau.rip##.fp-ui>div[style]
-xnhau.rip##.sponsor
-xnhau.rip##.spot
+xnhauvn.com##.fp-ui>div[style]
+xnhauvn.com##.sponsor
+xnhauvn.com##.spot
 xnxx.com###content-ad-top-zone
 xoilac.livecdnem.com##.odds-button
 xoilac.livecdnem.com##.odds-button2
 xphimsexvl.com##.quangcaomobile
-xxsexhihi.cc##.catfish-bottom
-xxsexhihi.cc##.catfish-top
-xxsexhihi.cc##.xx-ads
 yanhh3d.you###catfish-ads
 ybox.vn###ybox-H1>div[style]
 ycongnghe.com##.td-container-wrap.td-logo-wrap-full.td-banner-wrap-full
