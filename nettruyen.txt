@@ -6,6 +6,8 @@
 @@||kcgsbok.com^$domain=hinettruyen.com
 ! Emoji picker trong phần bình luận.
 @@||cdn.jsdelivr.net^$domain=hinettruyen.com
+! Trang kiểm tra trình duyệt của Cloudflare: thiếu script này thì đợi mãi không vào được trang.
+@@||challenges.cloudflare.com^$domain=hinettruyen.com
 $nav-allow=hinettruyen.com
 
 ! --- Chặn mọi tài nguyên third-party ngoài allowlist ---
@@ -28,6 +30,6 @@ hinettruyen.com##.wap_bottombanner
 hinettruyen.com###floating
 hinettruyen.com##.banner
 hinettruyen.com##[id^="dl-banner"]
-hinettruyen.com##iframe:not([src*="youtube.com"])
+hinettruyen.com##iframe:not([src*="youtube.com"]):not([src*="challenges.cloudflare.com"])
 ! Chân trang: hàng trăm link cá độ (không có link nào của site).
 hinettruyen.com##.link-footer
