@@ -1,8 +1,8 @@
 ! Title: hostsVN
 ! Source: https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts
 ! License: MIT, https://github.com/bigdargon/hostsVN
-! Converted: 2026-12-07 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
-! Domains: 9368
+! Converted: 2026-12-23 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Domains: 9395
 ! Cosmetic: 0
 ||0a0d-d3l1vr.b-cdn.net^
 ||0i0i0i0.com^
@@ -447,6 +447,7 @@
 ||adevents.msn.com^
 ||adeventtracker.spotify.com^
 ||adeventtrackermonitoring.spotify.com^
+||adexchange.connatix.com^
 ||adexchangeclear.com^
 ||adexchangegate.com^
 ||adexchangemachine.com^
@@ -1115,6 +1116,7 @@
 ||adserver.break-even.it^
 ||adserver.cams.com^
 ||adserver.com^
+||adserver.connatix.com^
 ||adserver.digitoday.com^
 ||adserver.friendfinder.com^
 ||adserver.html.it^
@@ -2403,6 +2405,7 @@
 ||bfmio.com^
 ||bfwzpynoz.com^
 ||bg4nxu2u5t.com^
+||bgtwknxqlpp.com^
 ||bharalhallahs.com^
 ||bhcumsc.com^
 ||bhjkpnfsgejvo.com^
@@ -2596,6 +2599,7 @@
 ||browser-update.org^
 ||browser.events.data.msn.com^
 ||browsiprod.com^
+||brtggxecmgxexa.com^
 ||bruisebaseball.com^
 ||brutishlylifevoicing.com^
 ||brygella.com^
@@ -2750,6 +2754,7 @@
 ||ccxp.opencoccoc.com^
 ||cd-ads.com^
 ||cd.cococx.com^
+||cdm.connatix.com^
 ||cdn-ads.thesaigontimes.vn^
 ||cdn-bongdadem-net.cdn.ampproject.org^
 ||cdn-plus.roxot-panel.com^
@@ -2787,6 +2792,7 @@
 ||cdn.myad.vn^
 ||cdn.netcatx.com^
 ||cdn.onesignal.com^
+||cdn.onthe.io^
 ||cdn.pncloudfl.com^
 ||cdn.popupsmart.com^
 ||cdn.qc24h.com^
@@ -2807,6 +2813,8 @@
 ||cdn18685953.ahacdn.me^
 ||cdn19641441.ahacdn.me^
 ||cdn2.cache.vn^
+||cdn22904910.ahacdn.me^
+||cdn26121759.ahacdn.me^
 ||cdn28786515.ahacdn.me^
 ||cdn38871181.ahacdn.me^
 ||cdn40657009.ahacdn.me^
@@ -2815,8 +2823,10 @@
 ||cdn45892007.ahacdn.me^
 ||cdn46501877.ahacdn.me^
 ||cdn4ads.com^
+||cdn54405831.ahacdn.me^
 ||cdn61962044.ahacdn.me^
 ||cdn62004373.ahacdn.me^
+||cdn62542989.ahacdn.me^
 ||cdn65182383.ahacdn.me^
 ||cdn72891311.ahacdn.me^
 ||cdn81910013.ahacdn.me^
@@ -3139,6 +3149,7 @@
 ||config.mobilegamestats.com^
 ||config.safedk.com^
 ||config.sdk.scopely.io^
+||conjecturalair-shiponce.com^
 ||conjunctionrepresentativepowerless.com^
 ||connect.idocdn.com^
 ||connectad.io^
@@ -3406,6 +3417,7 @@
 ||d41.co^
 ||d4n.platformd.com^
 ||dable.io^
+||dabzkorak.in^
 ||dadgah.org^
 ||dads.wedobest.com.cn^
 ||dadsimz.com^
@@ -4054,6 +4066,7 @@
 ||fly-ads.net^
 ||flygame.io^
 ||flyingsquirellsmooch.com^
+||fmituzwu.de^
 ||fnbauniukvi.com^
 ||fnzocmpkp.com^
 ||fo.iemiq.com^
@@ -4543,6 +4556,7 @@
 ||hpzplstvlj.com^
 ||hq1.appsflyer.com^
 ||hqhxfrcxxky.com^
+||hqoobutlpmuai.com^
 ||hs-analytics.net^
 ||hs-banner.com^
 ||hs-scripts.com^
@@ -4595,6 +4609,7 @@
 ||i.cdnkimg.com^
 ||i.ctnsnet.com^
 ||i.mxplayer.j2inter.com^
+||i.onthe.io^
 ||i.singular.net^
 ||i.viafoura.co^
 ||i.w55c.net^
@@ -4727,6 +4742,7 @@
 ||information.com^
 ||informer.yandex.ru^
 ||infox.sg^
+||infoxnet.org^
 ||ing-district.clicktale.net^
 ||ing.clicktale.net^
 ||ingage.tech^
@@ -5031,6 +5047,7 @@
 ||kontera.com^
 ||korgiejoinyou.com^
 ||kostprice.com^
+||kqulinyfwbkyef.com^
 ||kqzyfj.com^
 ||krisydark.com^
 ||krjxhvyyzp.com^
@@ -5451,6 +5468,7 @@
 ||lwxoothcoq.com^
 ||lyssapebble.com^
 ||lytics.io^
+||lz.korunaunbrand.com^
 ||lziawdwi.in^
 ||lzjl.com^
 ||lzoazzruvkze.com^
@@ -6248,11 +6266,11 @@
 ||onmanectrictor.com^
 ||onmarketer.net^
 ||onmawmojth.com^
+||onmgaqjtedci.in^
 ||onmobile.com^
 ||onrt-stsdk.vivoglobal.com^
 ||onscroll.com^
 ||onstunkyr.com^
-||onthe.io^
 ||onwardperishvaluables.com^
 ||oofmhbmqdn.com^
 ||opehs.tanx.com^
@@ -6374,6 +6392,7 @@
 ||p16-ad.byteoversea.com^
 ||p23hxejm1.com^
 ||p4r24.eu^
+||p7cloud.net^
 ||pac.thesun.co.uk^
 ||pacekami.com^
 ||paddlemoscowsplit.com^
@@ -6389,6 +6408,7 @@
 ||pagiwp.com^
 ||palaceunlituntouched.com^
 ||palaroleg.guru^
+||palatablebunch.com^
 ||paleleaf.com^
 ||pallet.fm^
 ||panclndhgcpktf.com^
@@ -6696,6 +6716,7 @@
 ||prdredir.com^
 ||pre-adui.tg.meitu.com^
 ||pre.glotgrx.com^
+||prebid-server.connatix.com^
 ||prebid.org^
 ||prebid.trustedstack.com^
 ||precisioncounter.com^
@@ -6881,6 +6902,7 @@
 ||pushqwer.com^
 ||pushsar.com^
 ||pushtimize.com^
+||pushub.net^
 ||pushwoosh.com^
 ||pusishegre.com^
 ||puwpush.com^
@@ -8101,6 +8123,7 @@
 ||tc.vbnmhjlp.com^
 ||tcads.net^
 ||tcugibodvow.in^
+||td.antsyunboned.com^
 ||tdf.ringier.ch^
 ||tdid.m.qq.com^
 ||tdum.alibaba.com^
@@ -8131,6 +8154,7 @@
 ||telemetry.art19.com^
 ||telemetry.business.githubcopilot.com^
 ||telemetry.canva.com^
+||telemetry.data.nvidia.com^
 ||telemetry.dropbox.com^
 ||telemetry.enterprise.githubcopilot.com^
 ||telemetry.gfe.nvidia.com^
@@ -8138,6 +8162,7 @@
 ||telemetry.insights.video.a2z.com^
 ||telemetry.malwarebytes.com^
 ||telemetry.soundcloud.com^
+||telemetry.split.io^
 ||telemetry.swe.quicinc.com^
 ||telemetry.tradingview.com^
 ||teliad.de^
@@ -8544,6 +8569,7 @@
 ||trustx.org^
 ||tsiwqtng8huauw30n.com^
 ||tsyndicate.com^
+||tt.onthe.io^
 ||ttgmjfgldgv9ed10.com^
 ||ttrk.io^
 ||ttus.tructiepbongda.me^
@@ -9097,6 +9123,7 @@
 ||wurfl.io^
 ||wuzbhjpvsf.com^
 ||wvhba6470p.com^
+||ww.ozotypealisp.com^
 ||wwpvpbktgoets.space^
 ||www-banner.chat.ru^
 ||www-google-analytics.l.google.com^
