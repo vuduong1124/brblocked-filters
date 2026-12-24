@@ -1,9 +1,9 @@
 ! Title: ABPVN
 ! Source: https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn.txt
 ! License: GPLv3, https://github.com/abpvn/abpvn
-! Converted: 2026-12-22 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Converted: 2026-12-24 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
 ! Domains: 68
-! Cosmetic: 818
+! Cosmetic: 819
 ||ad.vidverto.io^
 ||adcenter.cx^
 ||adflex.vn^
@@ -259,6 +259,7 @@ file.gocmod.com##div.ad
 film4k.net##.unit-bar
 film4k.net##.unit-fish
 film4k.net##.unit-sheet
+film4k.net##a[data-dpad-skip]
 film4k.pl##.unit-bar
 film4k.pl##.unit-fish
 film4k.pl##.unit-sheet
@@ -446,8 +447,6 @@ misseschloe.co.za##.catfish-bottom
 misseschloe.co.za##.catfish-popup
 misseschloe.co.za##.catfish-top
 mmo4me.com##div[class*="ads"]
-moitruongdongagroup.com###popup-ad-box
-moitruongdongagroup.com##.banner-ad
 monkeyd.net.vn###affLayer
 monkeyd.net.vn##.justify-content-center.d-flex.mx-3.mx-lg-4.mt-3>[href]
 monkeydtruyen.com###affLayer
@@ -458,7 +457,7 @@ motchilltvphim.com###popup_banner_beta
 motchilltvphim.com##.sda-catfish
 motchillw.ac##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.fixed
 motchillxe.cc##.overlay-1
-motphimchilll.shop###catfish_ad_top
+motphimchilll.autos###catfish_ad_top
 motphimz.to##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.fixed
 nettruyen17s.com##.ad_info
 nettruyen17s.com##.ads_insert_shop
@@ -504,7 +503,6 @@ phimchautinhtri.net##[href="https://snapback.vn/"]
 phimchautinhtri.net##[href^="https://s.shopee.vn/"]
 phimdacap.tv###ads-popup
 phimdacap.tv###catfish
-phimhaysex.com##.xx-ads
 phimhdc.com##.mp-adz
 phimhdcss.com##.mp-adz
 phimmoic.vc##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.fixed
@@ -545,16 +543,18 @@ quatvn.here###popupBanner
 quatvn.here###popupOverlay
 quatvn.here###stickyFooterAds
 quatvn.here###topBannerAds
-rakhoizbq.cc###wap_bottombanner
-rakhoizbq.cc##.bookmaker-selector-container
-rakhoizbq.cc##.btn-8xbet
-rakhoizbq.cc##.btn-odds
-rakhoizbq.cc##.footer-banner
-rakhoizbq.cc##.sk_balloon
+rakhoizu.cc###wap_bottombanner
+rakhoizu.cc##.bookmaker-selector-container
+rakhoizu.cc##.btn-8xbet
+rakhoizu.cc##.btn-odds
+rakhoizu.cc##.footer-banner
+rakhoizu.cc##.sk_balloon
 reatimes.vn##div[class^="adv-"]
 rophim1.space##.sspp-area
 rophimz.cat##.sspp-area
 rophimz.top##.float-ck-center-lt
+rosamalva.com###popup-ad-box
+rosamalva.com##.banner-ad
 rphang.phd###aboveFirstPost
 rphang.phd##.bbMediaWrapper-inner>.samCodeUnit
 rphang.phd##.js-replyNewMessageContainer.block-body>div.samCodeUnit>.samItem
@@ -571,6 +571,10 @@ saostar.vn###mobi-top
 saostar.vn##.ads
 saostar.vn##.pc-bill
 sayhentai.cx##.float-ck-center-lt
+sexhihi9x.biz##.catfish-bottom
+sexhihi9x.biz##.catfish-top
+sexhihi9x.biz##.xx-ads
+sexmoinhat.pro##.xx-ads
 sexmupxinh.net##.catfish-top
 sexmupxinh.net##.catfix
 sexmupxinh.net##.xx-ads
@@ -752,7 +756,7 @@ videophapluat.baophapluat.vn##[class^="sticky-top"]
 videophapluat.baophapluat.vn##[href*="vietcombank.com.vn"]
 vieclam.tv###bnc0
 vieclam.tv###bnc1
-viet69.be##.footer-fixed-br-container
+viet69.menu##.footer-fixed-br-container
 viet69hayz.club###castfish
 viet69hayz.club##.popup
 viet69vn.at##.footer-fixed-br-container
@@ -775,9 +779,6 @@ vietnammedia.vnanet.vn##[href*="bit.ly"]
 vietnamnet.vn##.vmcadszone
 vietq.vn##section.mar20:nth-of-type(2)
 vietq.vn##section.mar20:nth-of-type(4)
-vlsexhihi.me##.catfish-bottom
-vlsexhihi.me##.catfish-top
-vlsexhihi.me##.xx-ads
 vlxxhot.net###ab_ctl
 vlxxhot.net##.adx1
 vn-motchill.com###vl-header-adx
