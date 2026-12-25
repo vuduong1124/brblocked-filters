@@ -1,9 +1,9 @@
 ! Title: ABPVN
 ! Source: https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn.txt
 ! License: GPLv3, https://github.com/abpvn/abpvn
-! Converted: 2026-12-24 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Converted: 2026-12-25 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
 ! Domains: 68
-! Cosmetic: 819
+! Cosmetic: 815
 ||ad.vidverto.io^
 ||adcenter.cx^
 ||adflex.vn^
@@ -446,6 +446,8 @@ misseschloe.co.za###vl-header-adx
 misseschloe.co.za##.catfish-bottom
 misseschloe.co.za##.catfish-popup
 misseschloe.co.za##.catfish-top
+mitrafastpay.com###popup-ad-box
+mitrafastpay.com##.banner-ad
 mmo4me.com##div[class*="ads"]
 monkeyd.net.vn###affLayer
 monkeyd.net.vn##.justify-content-center.d-flex.mx-3.mx-lg-4.mt-3>[href]
@@ -532,9 +534,9 @@ plcdn.xyz##.odds-button2
 qdnd.vn##.box-banner
 qmanga.art##.gwd-banner-image
 qmh.garden###catfish-ad-banner
-qmhv3.fun##.global-sticky-ads
-qmhv3.fun##.header>app-banner
-qmhv3.fun##.p-4.justify-center.items-center.flex.backdrop-blur-sm.bg-black\/80.z-\[9999\].inset-0.fixed
+qmhv3.pics##.global-sticky-ads
+qmhv3.pics##.header>app-banner
+qmhv3.pics##.p-4.justify-center.items-center.flex.backdrop-blur-sm.bg-black\/80.z-\[9999\].inset-0.fixed
 quantrimang.com###adrighttop
 quantrimang.com###adsposttop
 quantrimang.com##.adbox
@@ -543,18 +545,16 @@ quatvn.here###popupBanner
 quatvn.here###popupOverlay
 quatvn.here###stickyFooterAds
 quatvn.here###topBannerAds
-rakhoizu.cc###wap_bottombanner
-rakhoizu.cc##.bookmaker-selector-container
-rakhoizu.cc##.btn-8xbet
-rakhoizu.cc##.btn-odds
-rakhoizu.cc##.footer-banner
-rakhoizu.cc##.sk_balloon
+rakhoizbs.cc###wap_bottombanner
+rakhoizbs.cc##.bookmaker-selector-container
+rakhoizbs.cc##.btn-8xbet
+rakhoizbs.cc##.btn-odds
+rakhoizbs.cc##.footer-banner
+rakhoizbs.cc##.sk_balloon
 reatimes.vn##div[class^="adv-"]
 rophim1.space##.sspp-area
 rophimz.cat##.sspp-area
 rophimz.top##.float-ck-center-lt
-rosamalva.com###popup-ad-box
-rosamalva.com##.banner-ad
 rphang.phd###aboveFirstPost
 rphang.phd##.bbMediaWrapper-inner>.samCodeUnit
 rphang.phd##.js-replyNewMessageContainer.block-body>div.samCodeUnit>.samItem
@@ -582,10 +582,6 @@ sexphimhayw.pro##.quangcaomobile
 sextop.asia###video_player ~ div[id]
 sextop.asia##div[style^="position:fixed;inset:0px;z-index:100000;"]
 sexviet69.cc##.float-ck-center-lt
-sexviet88.ink###vl-header-wrapper
-sexviet88.ink##.vl-underplayer-wrapper
-sexviet88.ink##.xx-ads
-sexviet88.ink##body>div
 sofaflix.beauty##.site-catfish
 soha.vn##[id^="admzone"]
 sport5.vn##.afw-topbanner
@@ -756,7 +752,7 @@ videophapluat.baophapluat.vn##[class^="sticky-top"]
 videophapluat.baophapluat.vn##[href*="vietcombank.com.vn"]
 vieclam.tv###bnc0
 vieclam.tv###bnc1
-viet69.menu##.footer-fixed-br-container
+viet69.be##.footer-fixed-br-container
 viet69hayz.club###castfish
 viet69hayz.club##.popup
 viet69vn.at##.footer-fixed-br-container
