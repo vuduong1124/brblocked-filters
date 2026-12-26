@@ -457,7 +457,7 @@ motchilltvphim.com###popup_banner_beta
 motchilltvphim.com##.sda-catfish
 motchillw.ac##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.fixed
 motchillxe.cc##.overlay-1
-motphimchilll.autos###catfish_ad_top
+motphimchilll.work###catfish_ad_top
 motphimz.to##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.fixed
 nettruyen17s.com##.ad_info
 nettruyen17s.com##.ads_insert_shop
@@ -512,7 +512,6 @@ phimmoihd.shop##.\32 xl\:left-2.sm\:left-1.left-0.-translate-y-1\/2.z-40.top-1\/
 phimmoihd.shop##.\32 xl\:right-2.sm\:right-1.right-0.-translate-y-1\/2.z-40.top-1\/2.fixed
 phimmoihd.shop##.p-4.bg-black\/70.overflow-y-auto.justify-center.items-center.flex.z-\[70\].inset-0.fixed
 phimmoihd.shop##.pt-3.pb-1.px-2.z-\[60\].bottom-0.inset-x-0.fixed
-phimsexclub.net##.xx-ads
 phimsexhayvne.com##.float-ck-center-lt
 phimsexmoi3xs.net##.catfish-bottom
 phimtuoitho.tv##.pc-catfixx
@@ -544,12 +543,12 @@ quatvn.here###popupBanner
 quatvn.here###popupOverlay
 quatvn.here###stickyFooterAds
 quatvn.here###topBannerAds
-rakhoizbb.cc###wap_bottombanner
-rakhoizbb.cc##.bookmaker-selector-container
-rakhoizbb.cc##.btn-8xbet
-rakhoizbb.cc##.btn-odds
-rakhoizbb.cc##.footer-banner
-rakhoizbb.cc##.sk_balloon
+rakhoizbr.cc###wap_bottombanner
+rakhoizbr.cc##.bookmaker-selector-container
+rakhoizbr.cc##.btn-8xbet
+rakhoizbr.cc##.btn-odds
+rakhoizbr.cc##.footer-banner
+rakhoizbr.cc##.sk_balloon
 reatimes.vn##div[class^="adv-"]
 rophim1.space##.sspp-area
 rophimz.org.uk##.sspp-area
@@ -573,6 +572,7 @@ sayhentai.cx##.float-ck-center-lt
 sexhihi3x.com##.catfish-bottom
 sexhihi3x.com##.catfish-top
 sexhihi3x.com##.xx-ads
+sexloanluan.net##.xx-ads
 sexmupxinh.net##.catfish-top
 sexmupxinh.net##.catfix
 sexmupxinh.net##.xx-ads
@@ -719,8 +719,8 @@ tuoitre.vn##.box-qad
 tuoitre.vn##.content-amuasam
 tuoitre.vn##.section__r-vietlot
 universalwindscreens.co.uk##.banner-fixed
-uoconnor.com###popup-ad-box
-uoconnor.com##.banner-ad
+universprofessionnel.com###popup-ad-box
+universprofessionnel.com##.banner-ad
 v4u.vn##.Flagrow-Ads-under-header
 vailonxx.me###ab_ctl
 vailonxx.me##.vailo-sticky
@@ -869,9 +869,9 @@ xiuren.org###bannerIn
 xiuren.org###exoIMFrame
 xiuren.org###nativeAds_1505931906161
 xiuren.org##div[id^="exo_slider_"]
-xnhauvn.com##.fp-ui>div[style]
-xnhauvn.com##.sponsor
-xnhauvn.com##.spot
+xnhau.uno##.fp-ui>div[style]
+xnhau.uno##.sponsor
+xnhau.uno##.spot
 xnxx.com###content-ad-top-zone
 xoilac.livecdnem.com##.odds-button
 xoilac.livecdnem.com##.odds-button2
