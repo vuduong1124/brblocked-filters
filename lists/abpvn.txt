@@ -1,7 +1,7 @@
 ! Title: ABPVN
 ! Source: https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn.txt
 ! License: GPLv3, https://github.com/abpvn/abpvn
-! Converted: 2026-12-26 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Converted: 2026-12-27 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
 ! Domains: 68
 ! Cosmetic: 815
 ||ad.vidverto.io^
@@ -532,9 +532,9 @@ plcdn.xyz##.odds-button2
 qdnd.vn##.box-banner
 qmanga.art##.gwd-banner-image
 qmh.garden###catfish-ad-banner
-qmhv3.pics##.global-sticky-ads
-qmhv3.pics##.header>app-banner
-qmhv3.pics##.p-4.justify-center.items-center.flex.backdrop-blur-sm.bg-black\/80.z-\[9999\].inset-0.fixed
+qmhv3.space##.global-sticky-ads
+qmhv3.space##.header>app-banner
+qmhv3.space##.p-4.justify-center.items-center.flex.backdrop-blur-sm.bg-black\/80.z-\[9999\].inset-0.fixed
 quantrimang.com###adrighttop
 quantrimang.com###adsposttop
 quantrimang.com##.adbox
@@ -573,9 +573,9 @@ sexhihi3x.com##.catfish-bottom
 sexhihi3x.com##.catfish-top
 sexhihi3x.com##.xx-ads
 sexloanluan.net##.xx-ads
-sexmupxinh.net##.catfish-top
-sexmupxinh.net##.catfix
-sexmupxinh.net##.xx-ads
+sexmupxinh.cc##.catfish-top
+sexmupxinh.cc##.catfix
+sexmupxinh.cc##.xx-ads
 sexphimhayw.pro##.quangcaomobile
 sextop.asia###video_player ~ div[id]
 sextop.asia##div[style^="position:fixed;inset:0px;z-index:100000;"]
@@ -841,7 +841,7 @@ www.saostar.vn###mobi-sapo
 www.saostar.vn###page-skin-top-holder
 www.saostar.vn###pc-bill-top
 www.saostar.vn###pc-bill-top-1
-www.sieutamphim.cloud###scriptDiv
+www.sieutamphim.tech###scriptDiv
 www.toptruyenzone15.com##.advertisement
 www.tvmanh.com###adstop2
 www.tvmanh.com##.col-lg-4.hidden-xs.d-flex.flex-column.address-wrap
