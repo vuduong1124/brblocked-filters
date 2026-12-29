@@ -1,7 +1,7 @@
 ! Title: ABPVN
 ! Source: https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn.txt
 ! License: GPLv3, https://github.com/abpvn/abpvn
-! Converted: 2026-12-27 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Converted: 2026-12-29 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
 ! Domains: 68
 ! Cosmetic: 815
 ||ad.vidverto.io^
@@ -195,13 +195,13 @@ clipphot.co##.mini-player
 coinphoton.com##.header-fix-ads
 coinphoton.com##.lepopup-popup-container
 coinphoton.com##.lepopup-popup-overlay
-coiphim.christmas##.ad-floater
-coiphim.christmas##.ads
-coiphim.christmas##.banner
-coiphim.christmas##.popunder-link
-coiphim.christmas##.promotion-popup
-coiphim.christmas##.video-ad-layer
-coiphim.christmas##li.special.parent
+coiphim.cyou##.ad-floater
+coiphim.cyou##.ads
+coiphim.cyou##.banner
+coiphim.cyou##.popunder-link
+coiphim.cyou##.promotion-popup
+coiphim.cyou##.video-ad-layer
+coiphim.cyou##li.special.parent
 colatv45.live###catfish-ad
 colatv45.live##.blv-follow-btn
 colatv45.live##.btn-primary.btn
@@ -475,6 +475,8 @@ nhaccuatui.com##.nqc-zone
 nhacdj.vn###top-adv
 nhipcaudautu.vn##div[id^="ads_"]
 olm.vn##.olm-ads
+ome-musique.com###popup-ad-box
+ome-musique.com##.banner-ad
 onflix.lat##.fixed.inset-0.z-\[100\].flex.items-center.justify-center.bg-black\/60.p-4.animate-in.fade-in.duration-300
 onflix.lat##.lg\:bottom-0.bottom-\[94px\].duration-300.transition-all.pointer-events-none.justify-center.flex.z-40.inset-x-0.fixed
 onflix.lat##.space-y-0.py-2.lg\:pl-14.md\:px-12.px-1.w-full > .px-4.mx-auto.container.my-4.w-full.items-center.justify-center.flex
@@ -682,9 +684,9 @@ tinmoi.vn##.ads-position
 tinnhanhchungkhoan.vn##.fyi
 tinxe.vn##.box-bound-midd-middetail.box-bound-midd
 toquoc.vn##.banner
-tramphim.skin##.min-h-screen>.fixed.select-none
-tramphim.skin##aside.fixed
-tramphim.skin##main>.fixed
+tramphim.space##.min-h-screen>.fixed.select-none
+tramphim.space##aside.fixed
+tramphim.space##main>.fixed
 truyenaudiocv.org##.col-xs-12>.ads-large
 truyenaudiocv.org##.js-editors-choice-slider.editors-choice-slider>.adsbygoogle
 truyenfull.live###header-ads-full
@@ -719,8 +721,6 @@ tuoitre.vn##.box-qad
 tuoitre.vn##.content-amuasam
 tuoitre.vn##.section__r-vietlot
 universalwindscreens.co.uk##.banner-fixed
-universprofessionnel.com###popup-ad-box
-universprofessionnel.com##.banner-ad
 v4u.vn##.Flagrow-Ads-under-header
 vailonxx.me###ab_ctl
 vailonxx.me##.vailo-sticky
@@ -816,15 +816,15 @@ www.7mvn666.com##tr[id^="word_"]
 www.asianbookie.org##a[href^="/cgi-bin/to.cgi"]
 www.asu.baby##.nhacai
 www.asu.baby##.nhacai2
-www.baprang3.com##.BanerTop100
-www.baprang3.com##.adv-300-right
-www.baprang3.com##.banner-container
-www.baprang3.com##.banner-preload
-www.baprang3.com##.banner-preload-container
-www.baprang3.com##.catfish-bottom
-www.baprang3.com##.catfish-top
-www.baprang3.com##a[rel="nofollow"]
-www.baprang3.com##div[class^="catfish-"]
+www.baprang4.com##.BanerTop100
+www.baprang4.com##.adv-300-right
+www.baprang4.com##.banner-container
+www.baprang4.com##.banner-preload
+www.baprang4.com##.banner-preload-container
+www.baprang4.com##.catfish-bottom
+www.baprang4.com##.catfish-top
+www.baprang4.com##a[rel="nofollow"]
+www.baprang4.com##div[class^="catfish-"]
 www.clbgamesvn.com##.bannerBox
 www.clbgamesvn.com##.footerBanner
 www.clbgamesvn.com##center>[href*="tlink.vn"]

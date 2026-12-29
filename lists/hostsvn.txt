@@ -1,8 +1,8 @@
 ! Title: hostsVN
 ! Source: https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts
 ! License: MIT, https://github.com/bigdargon/hostsVN
-! Converted: 2026-12-23 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
-! Domains: 9395
+! Converted: 2026-12-29 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Domains: 9405
 ! Cosmetic: 0
 ||0a0d-d3l1vr.b-cdn.net^
 ||0i0i0i0.com^
@@ -660,6 +660,7 @@
 ||ads-api.x.com^
 ||ads-bi.zenkube.com^
 ||ads-bidder-api.twitter.com^
+||ads-bu.com^
 ||ads-cdn.fptplay.net^
 ||ads-cloud.rovio.com^
 ||ads-d.viber.com^
@@ -2542,6 +2543,7 @@
 ||boxlikesedativespinach.com^
 ||boxofwhisper.com^
 ||boxpr.aiservice.vn^
+||boxypluckunrelated.com^
 ||boyaidare.club^
 ||bpacihfabm.com^
 ||bpaqzithab.com^
@@ -3071,6 +3073,7 @@
 ||co.vlancaa.fun^
 ||co.vlancaa.site^
 ||cobalten.com^
+||cobjgfhzex.com^
 ||codedexchange.com^
 ||codon.vn^
 ||cognitivlabs.com^
@@ -4394,6 +4397,7 @@
 ||guardedschool.com^
 ||guardianapps.co.uk^
 ||guchihyfa.pro^
+||guhxwanarbik.in^
 ||guid.tpns.hk.tencent.com^
 ||guid.tpns.sgp.tencent.com^
 ||guid.tpns.sh.tencent.com^
@@ -5093,6 +5097,7 @@
 ||landingpagelagi.vn^
 ||landsideresendtrousers.com^
 ||langretsahibah.com^
+||lanky-bar.com^
 ||largeer.com^
 ||late-bloomingwalluphospital.com^
 ||laughcloth.com^
@@ -5130,6 +5135,7 @@
 ||lemmatechnologies.com^
 ||leonodikeu9sj10.com^
 ||lethargyplatingsatin.com^
+||letterrecoveryunplanted.com^
 ||lf-static.tiktokpangle-cdn-us.com^
 ||lfalfehuq.com^
 ||lfeeder.com^
@@ -7205,6 +7211,7 @@
 ||ringsrecord.com^
 ||riotousgrit.com^
 ||ripe-heart.com^
+||ripewing.com^
 ||risk.clearbit.com^
 ||riskexcel.com^
 ||rivalbuffetdifferently.com^
@@ -8824,6 +8831,7 @@
 ||vercel-insights.com^
 ||vericlick.com^
 ||verninchange.com^
+||vertigovitalitywieldable.com^
 ||veruta.com^
 ||verve.com^
 ||vervemobile.com^
@@ -8882,6 +8890,7 @@
 ||visitor.pixplug.in^
 ||visitpath.com^
 ||visual-pagerank.fr^
+||vitting.org^
 ||vityhoughinimal.com^
 ||vivaclix.com^
 ||vivvuvkra.com^
@@ -9234,6 +9243,7 @@
 ||yads.yahoo.co.jp^
 ||yads.yjtag.yahoo.co.jp^
 ||yandexadexchange.net^
+||yaoahvlfammze.com^
 ||yb.hoodoescopses.com^
 ||yb26b.com^
 ||ybrantdigital.com^
