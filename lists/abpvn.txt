@@ -1,7 +1,7 @@
 ! Title: ABPVN
 ! Source: https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn.txt
 ! License: GPLv3, https://github.com/abpvn/abpvn
-! Converted: 2026-12-29 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Converted: 2026-12-30 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
 ! Domains: 68
 ! Cosmetic: 815
 ||ad.vidverto.io^
@@ -144,11 +144,6 @@ boctem.org###popup-giua-man-hinh
 bongda12h365.com##.list-dat-cuoc
 bongda24h.vn##.ads
 bongdainfox.tv##a[rel="nofollow"]
-bongdanet.online###xs-ads
-bongdanet.online##.ads-home-hide
-bongdanet.online##.widget-bets
-bongdanet.online##div.w-menu-datcuoc
-bongdanet.online##div[id^="ads_banner_bdn"]
 bongdaso66.net###right_float
 bongdaso66.net##[class*="_banner"]
 bongdaso66.net##[id$="float_banner"]
@@ -263,6 +258,10 @@ film4k.net##a[data-dpad-skip]
 film4k.pl##.unit-bar
 film4k.pl##.unit-fish
 film4k.pl##.unit-sheet
+filmmoi.sbs###mb-catfish
+filmmoi.sbs###pc-catfish
+filmmoi.sbs##.ad-container
+filmmoi.sbs##.popUpBannerBox
 freeplayervideo.com###player + div[id]
 freeplayervideo.com##.jw-logo
 freeplayervideo.com##.playover
@@ -316,6 +315,8 @@ gocmod.com##center:has(.adsbygoogle)
 gocmod.com##div[style^="position: fixed"]
 googleapiscdn.com###avs-banner-overlay
 googleapiscdn.com###avs-pause-ad
+grobogantoday.com###popup-ad-box
+grobogantoday.com##.banner-ad
 haysexvn.shop###vl-header-adx
 haysexvn.shop##.castfish-wrappe
 haysexvn.shop##.popup
@@ -475,8 +476,6 @@ nhaccuatui.com##.nqc-zone
 nhacdj.vn###top-adv
 nhipcaudautu.vn##div[id^="ads_"]
 olm.vn##.olm-ads
-ome-musique.com###popup-ad-box
-ome-musique.com##.banner-ad
 onflix.lat##.fixed.inset-0.z-\[100\].flex.items-center.justify-center.bg-black\/60.p-4.animate-in.fade-in.duration-300
 onflix.lat##.lg\:bottom-0.bottom-\[94px\].duration-300.transition-all.pointer-events-none.justify-center.flex.z-40.inset-x-0.fixed
 onflix.lat##.space-y-0.py-2.lg\:pl-14.md\:px-12.px-1.w-full > .px-4.mx-auto.container.my-4.w-full.items-center.justify-center.flex
@@ -515,12 +514,8 @@ phimmoihd.shop##.\32 xl\:right-2.sm\:right-1.right-0.-translate-y-1\/2.z-40.top-
 phimmoihd.shop##.p-4.bg-black\/70.overflow-y-auto.justify-center.items-center.flex.z-\[70\].inset-0.fixed
 phimmoihd.shop##.pt-3.pb-1.px-2.z-\[60\].bottom-0.inset-x-0.fixed
 phimsexhayvne.com##.float-ck-center-lt
-phimsexmoi3xs.net##.catfish-bottom
+phimsexsuong3x.net##.catfish-bottom
 phimtuoitho.tv##.pc-catfixx
-phimvs.sbs###mb-catfish
-phimvs.sbs###pc-catfish
-phimvs.sbs##.ad-container
-phimvs.sbs##.popUpBannerBox
 phunumoi.net.vn##div[id^="ads_"]
 phuongtrinhhoahoc.com##.fixed
 phuongtrinhhoahoc.com##.shadow-card + .mt-2
@@ -545,12 +540,12 @@ quatvn.here###popupBanner
 quatvn.here###popupOverlay
 quatvn.here###stickyFooterAds
 quatvn.here###topBannerAds
-rakhoizbr.cc###wap_bottombanner
-rakhoizbr.cc##.bookmaker-selector-container
-rakhoizbr.cc##.btn-8xbet
-rakhoizbr.cc##.btn-odds
-rakhoizbr.cc##.footer-banner
-rakhoizbr.cc##.sk_balloon
+rakhoizbt.cc###wap_bottombanner
+rakhoizbt.cc##.bookmaker-selector-container
+rakhoizbt.cc##.btn-8xbet
+rakhoizbt.cc##.btn-odds
+rakhoizbt.cc##.footer-banner
+rakhoizbt.cc##.sk_balloon
 reatimes.vn##div[class^="adv-"]
 rophim1.space##.sspp-area
 rophimz.org.uk##.sspp-area
@@ -574,7 +569,6 @@ sayhentai.cx##.float-ck-center-lt
 sexhihi3x.com##.catfish-bottom
 sexhihi3x.com##.catfish-top
 sexhihi3x.com##.xx-ads
-sexloanluan.net##.xx-ads
 sexmupxinh.cc##.catfish-top
 sexmupxinh.cc##.catfix
 sexmupxinh.cc##.xx-ads
@@ -825,6 +819,11 @@ www.baprang4.com##.catfish-bottom
 www.baprang4.com##.catfish-top
 www.baprang4.com##a[rel="nofollow"]
 www.baprang4.com##div[class^="catfish-"]
+www.bongdanet.co###xs-ads
+www.bongdanet.co##.ads-home-hide
+www.bongdanet.co##.widget-bets
+www.bongdanet.co##div.w-menu-datcuoc
+www.bongdanet.co##div[id^="ads_banner_bdn"]
 www.clbgamesvn.com##.bannerBox
 www.clbgamesvn.com##.footerBanner
 www.clbgamesvn.com##center>[href*="tlink.vn"]
@@ -869,13 +868,14 @@ xiuren.org###bannerIn
 xiuren.org###exoIMFrame
 xiuren.org###nativeAds_1505931906161
 xiuren.org##div[id^="exo_slider_"]
-xnhau.uno##.fp-ui>div[style]
-xnhau.uno##.sponsor
-xnhau.uno##.spot
+xnhau.tax##.fp-ui>div[style]
+xnhau.tax##.sponsor
+xnhau.tax##.spot
 xnxx.com###content-ad-top-zone
 xoilac.livecdnem.com##.odds-button
 xoilac.livecdnem.com##.odds-button2
 xphimsexvl.com##.quangcaomobile
+xxxphim.club##.xx-ads
 yanhh3d.you###catfish-ads
 ybox.vn###ybox-H1>div[style]
 ycongnghe.com##.td-container-wrap.td-logo-wrap-full.td-banner-wrap-full
