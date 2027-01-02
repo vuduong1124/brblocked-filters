@@ -1,7 +1,7 @@
 ! Title: Peter Lowe
 ! Source: https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext
 ! License: https://pgl.yoyo.org/adservers/policy.php
-! Converted: 2026-12-30 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
+! Converted: 2027-01-02 by https://github.com/vuduong1124/brblocked-filters/blob/main/tools/convert.py
 ! Domains: 3556
 ! Cosmetic: 0
 ||1-1ads.com^
@@ -1473,6 +1473,7 @@
 ||directaclick.com^
 ||directorym.com^
 ||discountclick.com^
+||discover-tech.io^
 ||discreetfield.com^
 ||displayvertising.com^
 ||disqusads.com^
@@ -2080,7 +2081,6 @@
 ||linksoutside.com^
 ||linkstable.com^
 ||linkstorms.com^
-||linkswaper.com^
 ||linksynergy.com^
 ||linktarget.com^
 ||linkvertise.com^
